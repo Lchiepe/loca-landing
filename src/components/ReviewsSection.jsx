@@ -30,7 +30,7 @@ export default function ReviewsSection({ reviews, onOpenReviewModal }) {
               <span className="text-teal-gradient">ARE EXPERIENCING.</span>
             </h2>
             <p className="mt-4 text-gray-400 text-sm sm:text-base max-w-xl">
-              Authentic reactions from early testers using Loco to find friends nearby, discover spontaneous gatherings, and navigate their cities.
+              Authentic reactions from early testers using LOCA App to find friends nearby, discover spontaneous gatherings, and navigate their cities.
             </p>
           </div>
 

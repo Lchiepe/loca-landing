@@ -19,12 +19,12 @@ export default function Footer() {
               <div className="w-8 h-8 rounded-lg bg-[#914BF1] p-1 flex items-center justify-center">
                 <img 
                   src="/assets/Logo/Loca1.png" 
-                  alt="Loco Logo" 
+                  alt="LOCA App Logo" 
                   className="w-full h-full object-contain"
                   onError={(e) => { e.target.src = '/assets/images/logo.png'; }}
                 />
               </div>
-              <span className="font-display font-black text-xl text-white tracking-tight">LOCO</span>
+              <span className="font-display font-black text-xl text-white tracking-tight">LOCA <span className="font-medium text-base text-white/80">App</span></span>
             </div>
 
             <p className="text-xs text-gray-400 max-w-sm leading-relaxed">
@@ -89,7 +89,7 @@ export default function Footer() {
         {/* Bottom Credits & Back to Top */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-gray-500">
           <div className="flex items-center gap-1">
-            <span>© {new Date().getFullYear()} Loco. Crafted with</span>
+            <span>© {new Date().getFullYear()} LOCA App. Crafted with</span>
             <Heart className="w-3.5 h-3.5 text-[#00F5D4] fill-[#00F5D4]" />
             <span>by Lore Chiepe.</span>
           </div>

@@ -8,7 +8,7 @@ export default function FeaturesSection() {
       title: 'Interactive MyMap & Radar',
       tag: 'REAL-TIME PROXIMITY',
       description: 'Connect directly with the heartbeat of your city. Powered by Google Maps engine, MyMap allows you to broadcast your live radar, explore active hotspots, and meet friends naturally without awkward "where are you?" texts.',
-      screenshot: '/assets/screenshots/screen_map.png',
+      screenshot: '/assets/screenshots/screen_mymap_live.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
       stats: 'Sub-second Radar Updates',
       caption: 'Actual MyMap Live Interface'
@@ -18,20 +18,20 @@ export default function FeaturesSection() {
       title: 'Real-Time In-App Messenger',
       tag: 'SPONTANEOUS COORDINATION',
       description: 'Keep your crew informed about your plans. Send instant invites to pinned places or share destinations with friends. Seamlessly transition from a chat conversation to meeting up in the physical world.',
-      screenshot: '/assets/screenshots/screen_chat.png',
+      screenshot: '/assets/screenshots/screen_chats_live.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
       stats: 'Instant Pin Drops & Sync',
       caption: 'Actual In-App Chat Interface'
     },
     {
       sys: '03',
-      title: 'Profile & Social Circles',
+      title: 'Explore Curated Activities',
       tag: 'IDENTITY & DISCOVERY',
-      description: 'Curate your active circles, saved destinations, and discovery radius. Complete control over your location privacy—choose when to broadcast your radar and who sees your proximity.',
-      screenshot: '/assets/screenshots/screen_profile.png',
+      description: 'Discover popular local events categorized by sports, tech, gaming, and nightlife. Complete control over your location privacy—choose when to broadcast your radar and who sees your proximity.',
+      screenshot: '/assets/screenshots/screen_live.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
       stats: '100% Privacy-First Architecture',
-      caption: 'Actual Profile & Settings View'
+      caption: 'Actual Explore Feed'
     }
   ];
 
@@ -54,7 +54,7 @@ export default function FeaturesSection() {
           </div>
 
           <p className="text-gray-400 max-w-md text-sm sm:text-base leading-relaxed">
-            Traditional social media was engineered to keep your eyes locked to a feed. Loco is built to get you out into your city, exploring and sharing moments with people who matter.
+            Traditional social media was engineered to keep your eyes locked to a feed. <strong className="text-white">LOCA App</strong> is built to get you out into your city, exploring and sharing moments with people who matter.
           </p>
         </div>
 

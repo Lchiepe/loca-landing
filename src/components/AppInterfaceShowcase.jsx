@@ -7,22 +7,34 @@ export default function AppInterfaceShowcase() {
   const screens = [
     {
       id: 'map',
-      title: 'Real-Time Radar & Map',
+      title: 'MyMap Radar & Live Grid',
       category: 'NAVIGATION & PROXIMITY',
-      image: '/assets/screenshots/screen_map.png',
-      description: 'The core MyMap view showing live friend locations, custom pinned hotspots, and real-time proximity alerts without algorithmic feed noise.',
+      image: '/assets/screenshots/screen_mymap_live.png',
+      description: 'The core MyMap view showing live friend proximity with custom avatars, searched destinations, and real-time pinned hotspots without algorithmic feed noise.',
       highlights: [
-        'Google Maps native rendering engine',
+        'Native Google Maps dark mode clustering',
         'Sub-second location ping synchronization',
-        'Direct pin dropping for instant hangouts'
+        'Instant pin dropping for spontaneous meetups'
+      ]
+    },
+    {
+      id: 'explore',
+      title: 'Discover & Event Categories',
+      category: 'COMMUNITY & ACTIVITIES',
+      image: '/assets/screenshots/screen_live.png',
+      description: 'Browse what is actively happening around you. Instant filters for Gaming, Sports, Tech, and Local Expos with venue dates and direct calendar sync.',
+      highlights: [
+        'Curated proximity event aggregator',
+        'Multi-category filtering (Tech, Sports, Gaming)',
+        'Direct directions and attendee coordination'
       ]
     },
     {
       id: 'chat',
-      title: 'In-App Messenger & Groups',
+      title: 'In-App Messenger & Channels',
       category: 'COMMUNICATION ENGINE',
-      image: '/assets/screenshots/screen_chat.png',
-      description: 'Seamless group chats and direct messaging integrated with live geolocation markers, letting you plan without switching between 5 different apps.',
+      image: '/assets/screenshots/screen_chats_live.png',
+      description: 'Seamless group chats and direct messaging integrated with live geolocation markers, letting you plan and meet without juggling five different messaging apps.',
       highlights: [
         'Real-time messaging channels',
         'Location attachment and shared pins',
@@ -33,11 +45,11 @@ export default function AppInterfaceShowcase() {
       id: 'profile',
       title: 'Profile & Circle Security',
       category: 'IDENTITY & PRIVACY',
-      image: '/assets/screenshots/screen_profile.png',
-      description: 'Total control over your social presence. Toggle ghost mode, adjust your visibility radius, and customize which friends can discover your active radar.',
+      image: '/assets/screenshots/screen_profile_live.png',
+      description: 'Total control over your social presence. Toggle your visibility radius, manage your private circles, and customize who discovers your radar.',
       highlights: [
-        'Full visibility privacy controls',
-        'Saved favorite destinations and spots',
+        'Granular privacy and radius controls',
+        'Saved favorite destinations and moments',
         'Clean, distraction-free profile layout'
       ]
     }
@@ -58,10 +70,10 @@ export default function AppInterfaceShowcase() {
             <span>AUTHENTIC PRODUCT INTERFACE</span>
           </div>
           <h2 className="font-display font-black text-4xl sm:text-5xl uppercase tracking-tight text-white">
-            INSIDE THE <span className="text-teal-gradient">LOCO APP.</span>
+            INSIDE THE <span className="text-teal-gradient">LOCA APP.</span>
           </h2>
           <p className="mt-4 text-gray-400 text-sm sm:text-base leading-relaxed">
-            Direct captures from the active mobile build. Designed with Flutter for fluid 60fps performance on iOS and Android.
+            Direct captures from the active mobile build running on Android & iOS. Designed with Flutter for fluid 60fps performance.
           </p>
 
           {/* Interactive Screen Tabs */}

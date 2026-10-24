@@ -72,7 +72,7 @@ export default function WaitlistSection() {
                     className="px-4 py-2 rounded-xl bg-white/[0.06] hover:bg-white/10 text-white text-xs font-mono flex items-center justify-center gap-2 mx-auto transition-colors"
                   >
                     <Copy className="w-3.5 h-3.5 text-[#00F5D4]" />
-                    <span>{copied ? 'Link Copied to Clipboard!' : 'Share Loco with Friends'}</span>
+                    <span>{copied ? 'Link Copied to Clipboard!' : 'Share LOCA App with Friends'}</span>
                   </button>
                 </div>
               </div>

@@ -23,11 +23,11 @@ export default function Navbar({ onOpenReviewModal }) {
         
         {/* Brand & Telemetry Badge */}
         <div className="flex items-center gap-4">
-          <a href="#" className="flex items-center gap-3 group focus:outline-none" aria-label="Loco Home">
+          <a href="#" className="flex items-center gap-3 group focus:outline-none" aria-label="LOCA App Home">
             <div className="relative w-9 h-9 rounded-xl bg-gradient-to-br from-[#914BF1] to-[#12072B] p-0.5 shadow-md shadow-[#914BF1]/30 transition-transform group-hover:scale-105">
               <img 
                 src="/assets/Logo/Loca1.png" 
-                alt="Loco App Logo" 
+                alt="LOCA App Logo" 
                 className="w-full h-full object-contain rounded-[10px]"
                 onError={(e) => {
                   e.target.onerror = null;
@@ -36,8 +36,11 @@ export default function Navbar({ onOpenReviewModal }) {
               />
             </div>
             <div className="flex flex-col">
-              <span className="font-display font-black text-xl tracking-tight text-white flex items-center gap-2">
-                LOCO <span className="text-[9px] uppercase font-mono tracking-widest px-2 py-0.5 rounded-full bg-[#00F5D4]/10 text-[#00F5D4] border border-[#00F5D4]/30">RADAR LIVE</span>
+              <span className="font-display font-black text-xl tracking-tight text-white flex items-center gap-1.5">
+                LOCA <span className="text-white/80 font-medium text-base">App</span>
+                <span className="text-[9px] uppercase font-mono tracking-widest px-2 py-0.5 rounded-full bg-[#00F5D4]/10 text-[#00F5D4] border border-[#00F5D4]/30 ml-1">
+                  RADAR LIVE
+                </span>
               </span>
             </div>
           </a>
@@ -142,7 +145,7 @@ export default function Navbar({ onOpenReviewModal }) {
               className="w-full py-3 rounded-lg text-xs font-mono uppercase tracking-wider text-center bg-white/[0.06] hover:bg-white/10 text-white border border-white/10 flex items-center justify-center gap-2"
             >
               <Star className="w-4 h-4 text-[#00F5D4]" />
-              Leave App Review
+              Leave LOCA App Review
             </button>
             <a
               href="#waitlist"

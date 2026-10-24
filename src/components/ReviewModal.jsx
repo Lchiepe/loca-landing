@@ -77,7 +77,7 @@ export default function ReviewModal({ isOpen, onClose, onAddReview }) {
             </div>
             <h3 className="font-display font-extrabold text-2xl text-white">Review Published!</h3>
             <p className="text-gray-300 text-sm max-w-xs font-mono">
-              Thank you for testing Loco. Your review is now live on the public feed.
+              Thank you for testing LOCA App. Your review is now live on the public feed.
             </p>
           </div>
         ) : (
@@ -88,7 +88,7 @@ export default function ReviewModal({ isOpen, onClose, onAddReview }) {
                 COMMUNITY FEEDBACK
               </div>
               <h3 id="modal-title" className="font-display font-extrabold text-2xl text-white tracking-tight">
-                Drop Your Loco Review
+                Drop Your LOCA App Review
               </h3>
               <p className="text-xs text-gray-400 mt-1">
                 Help Lore shape the next generation of real-time location social apps.

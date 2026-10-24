@@ -106,7 +106,7 @@ export default function CreatorStory() {
                   I noticed that modern social apps have become engagement traps—keeping us scrolling through synthetic algorithms instead of encouraging us to experience our surroundings. Whether it’s discovering spontaneous gatherings, meeting friends nearby, or finding local hangouts, real-time physical experiences were missing.
                 </p>
                 <p>
-                  I created <strong className="text-white font-semibold">LOCO</strong> as an indie solo project to bridge the gap between digital interaction and real-world connection. Integrating Flutter, location services, real-time sync, and interactive map clusters has been a deep engineering challenge—and seeing users meet up in real life is what drives this dream forward.
+                  I created <strong className="text-white font-semibold">LOCA App</strong> as an indie solo project to bridge the gap between digital interaction and real-world connection. Integrating Flutter, location services, real-time sync, and interactive map clusters has been a deep engineering challenge—and seeing users meet up in real life is what drives this dream forward.
                 </p>
               </div>
 

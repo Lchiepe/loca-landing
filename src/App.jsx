@@ -26,7 +26,7 @@ const INITIAL_REVIEWS = [
     name: 'Marcus Thorne',
     affiliation: 'Urban Explorer',
     rating: 5,
-    comment: 'Loco is what social media was always supposed to be before engagement algorithms ruined it. You actually discover what is happening around your block and city in real time.',
+    comment: 'LOCA App is what social media was always supposed to be before engagement algorithms ruined it. You actually discover what is happening around your block and city in real time.',
     date: '3 days ago',
     verified: true,
     avatar: '/assets/images/avatar-2.png'
@@ -56,7 +56,7 @@ const INITIAL_REVIEWS = [
     name: 'Elena Rostova',
     affiliation: 'Beta Tester',
     rating: 5,
-    comment: 'Finally a social app that encourages people to leave the house. The in-app chat with location integration is super smooth on Android.',
+    comment: 'Finally a social app that encourages people to leave the house. The LOCA App in-app chat with location integration is super smooth on Android.',
     date: '2 weeks ago',
     verified: true,
     avatar: '/assets/images/avatar-5.png'
@@ -66,7 +66,7 @@ const INITIAL_REVIEWS = [
 export default function App() {
   const [reviews, setReviews] = useState(() => {
     try {
-      const saved = localStorage.getItem('loco_user_reviews');
+      const saved = localStorage.getItem('loca_app_user_reviews');
       if (saved) {
         const parsed = JSON.parse(saved);
         return [...parsed, ...INITIAL_REVIEWS];
@@ -80,9 +80,9 @@ export default function App() {
   const handleAddReview = (newReview) => {
     setReviews(prev => [newReview, ...prev]);
     try {
-      const saved = localStorage.getItem('loco_user_reviews');
+      const saved = localStorage.getItem('loca_app_user_reviews');
       const existing = saved ? JSON.parse(saved) : [];
-      localStorage.setItem('loco_user_reviews', JSON.stringify([newReview, ...existing]));
+      localStorage.setItem('loca_app_user_reviews', JSON.stringify([newReview, ...existing]));
     } catch (e) {}
   };
 

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowRight, Star, ShieldCheck, Zap, Layers, MessageSquare, Compass, User } from 'lucide-react';
+import { ArrowRight, Star, ShieldCheck, Zap, Layers, MessageSquare, Compass, User, Sparkles } from 'lucide-react';
 
 export default function Hero({ onOpenReviewModal }) {
   const [activeScreen, setActiveScreen] = useState('map');
@@ -8,29 +8,36 @@ export default function Hero({ onOpenReviewModal }) {
     map: {
       title: 'MyMap Radar',
       tag: 'REAL-TIME GEO LOCATION',
-      image: '/assets/screenshots/screen_map.png',
-      caption: 'Interactive map broadcasting friend proximity & pinned spots in real time.',
-      pill: 'LIVE PINS'
+      image: '/assets/screenshots/screen_mymap_live.png',
+      caption: 'Live location radar with custom user avatars, search bar, and pinned hangout spots.',
+      pill: 'RADAR ACTIVE'
     },
-    chat: {
+    home: {
+      title: 'Discover & Popular Events',
+      tag: 'COMMUNITY FEED',
+      image: '/assets/screenshots/screen_live.png',
+      caption: 'Explore curated events by category (Sports, Gaming, Tech) in your immediate area.',
+      pill: 'LIVE EXPLORE'
+    },
+    chats: {
       title: 'In-App Messenger',
-      tag: 'GROUP & DIRECT SYNC',
-      image: '/assets/screenshots/screen_chat.png',
-      caption: 'Direct coordination, chat channels, and instant location invite drops.',
-      pill: 'ENCRYPTED'
+      tag: 'REAL-TIME CHAT',
+      image: '/assets/screenshots/screen_chats_live.png',
+      caption: 'Direct group messages and location drops without switching between apps.',
+      pill: 'DIRECT SYNC'
     },
     profile: {
-      title: 'Profile & Moments',
-      tag: 'IDENTITY & DISCOVERY',
-      image: '/assets/screenshots/screen_profile.png',
-      caption: 'Curate your active circles, saved destinations, and personal radius.',
-      pill: 'CUSTOM RADAR'
+      title: 'Profile & Presence',
+      tag: 'IDENTITY & PRIVACY',
+      image: '/assets/screenshots/screen_profile_live.png',
+      caption: 'Complete control over your visibility, radius, and saved hotspots.',
+      pill: 'CUSTOM CIRCLE'
     }
   };
 
   return (
     <section className="relative min-h-screen pt-32 pb-24 flex items-center justify-center overflow-hidden bg-grid-pattern">
-      {/* Ambient background glows with sleek violet & teal */}
+      {/* Ambient background glows */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-[#914BF1]/15 rounded-full blur-[150px] pointer-events-none -z-10" />
       <div className="absolute top-1/3 right-10 w-[450px] h-[450px] bg-[#00F5D4]/10 rounded-full blur-[140px] pointer-events-none -z-10" />
       <div className="absolute bottom-10 left-10 w-[400px] h-[400px] bg-[#914BF1]/10 rounded-full blur-[130px] pointer-events-none -z-10" />
@@ -58,7 +65,7 @@ export default function Hero({ onOpenReviewModal }) {
 
             {/* Subtitle */}
             <p className="text-base sm:text-lg text-gray-300 max-w-xl font-normal leading-relaxed">
-              Step outside the algorithm. <strong className="text-white font-semibold">LOCO</strong> connects you to real people, live events, and spontaneous plans pinned directly onto the map of your campus and city.
+              Step outside the algorithm. <strong className="text-white font-semibold">LOCA App</strong> connects you to real people, live events, and spontaneous plans pinned directly onto the map of your city.
             </p>
 
             {/* CTAs */}
@@ -98,14 +105,14 @@ export default function Hero({ onOpenReviewModal }) {
 
           </div>
 
-          {/* Right Column: Sleek Phone Mockup displaying Real App Screenshots */}
+          {/* Right Column: Sleek Phone Mockup displaying Live App Screenshots */}
           <div className="lg:col-span-5 flex flex-col items-center relative">
             
             {/* Interactive Screen Selector Pills */}
-            <div className="mb-4 flex items-center gap-1.5 p-1 rounded-xl bg-[#11121C]/90 border border-white/[0.08] backdrop-blur-md shadow-lg z-20">
+            <div className="mb-4 flex flex-wrap items-center justify-center gap-1.5 p-1 rounded-xl bg-[#11121C]/90 border border-white/[0.08] backdrop-blur-md shadow-lg z-20">
               <button
                 onClick={() => setActiveScreen('map')}
-                className={`px-3 py-1.5 rounded-lg text-[11px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
+                className={`px-3 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
                   activeScreen === 'map'
                     ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
                     : 'text-gray-400 hover:text-white'
@@ -116,20 +123,32 @@ export default function Hero({ onOpenReviewModal }) {
               </button>
 
               <button
-                onClick={() => setActiveScreen('chat')}
-                className={`px-3 py-1.5 rounded-lg text-[11px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
-                  activeScreen === 'chat'
+                onClick={() => setActiveScreen('home')}
+                className={`px-3 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
+                  activeScreen === 'home'
+                    ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
+                    : 'text-gray-400 hover:text-white'
+                }`}
+              >
+                <Sparkles className="w-3.5 h-3.5" />
+                <span>Explore</span>
+              </button>
+
+              <button
+                onClick={() => setActiveScreen('chats')}
+                className={`px-3 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
+                  activeScreen === 'chats'
                     ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
                     : 'text-gray-400 hover:text-white'
                 }`}
               >
                 <MessageSquare className="w-3.5 h-3.5" />
-                <span>Chat</span>
+                <span>Chats</span>
               </button>
 
               <button
                 onClick={() => setActiveScreen('profile')}
-                className={`px-3 py-1.5 rounded-lg text-[11px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
+                className={`px-3 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
                   activeScreen === 'profile'
                     ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
                     : 'text-gray-400 hover:text-white'
@@ -189,7 +208,7 @@ export default function Hero({ onOpenReviewModal }) {
               </div>
               <div className="text-left">
                 <p className="text-[10px] font-mono uppercase text-gray-400">Live Telemetry</p>
-                <p className="text-xs font-bold text-white">Genuine App Interface</p>
+                <p className="text-xs font-bold text-white">Genuine LOCA App Interface</p>
               </div>
             </div>
 
