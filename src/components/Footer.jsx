@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Heart, Shield, Terminal } from 'lucide-react';
+import { ArrowUp, Heart, Terminal } from 'lucide-react';
 import { GithubIcon } from './Icons';
 
 export default function Footer() {
@@ -8,10 +8,10 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-[#050608] border-t border-white/10 pt-16 pb-12 text-gray-400 text-sm">
+    <footer className="bg-[#050608] border-t border-white/[0.08] pt-16 pb-12 text-gray-400 text-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-white/[0.08]">
           
           {/* Col 1: Brand & Bio */}
           <div className="md:col-span-2 space-y-4">
@@ -28,7 +28,7 @@ export default function Footer() {
             </div>
 
             <p className="text-xs text-gray-400 max-w-sm leading-relaxed">
-              The real-time location network engineered to reconnect people in physical spaces. Designed, engineered, and maintained by Lore Chiepe at Queen’s University, Kingston, Ontario.
+              The real-time location network engineered to reconnect people in physical spaces. Designed, engineered, and maintained by Lore Chiepe.
             </p>
 
             <div className="flex items-center gap-3 pt-2">
@@ -36,7 +36,7 @@ export default function Footer() {
                 href="https://github.com/Lchiepe/Location-based-social-planning-app"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center text-gray-300 hover:text-white transition-colors"
+                className="w-8 h-8 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] flex items-center justify-center text-gray-300 hover:text-white transition-colors"
                 aria-label="GitHub Repository"
               >
                 <GithubIcon className="w-4 h-4" />
@@ -45,41 +45,41 @@ export default function Footer() {
                 href="https://github.com/Lchiepe"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-8 h-8 rounded-lg bg-white/5 hover:bg-white/10 border border-white/10 flex items-center justify-center text-gray-300 hover:text-white transition-colors"
+                className="w-8 h-8 rounded-lg bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] flex items-center justify-center text-gray-300 hover:text-white transition-colors"
                 aria-label="Lore Chiepe GitHub Profile"
               >
-                <Terminal className="w-4 h-4" />
+                <Terminal className="w-4 h-4 text-[#00F5D4]" />
               </a>
             </div>
           </div>
 
           {/* Col 2: Navigation */}
-          <div className="space-y-3">
-            <p className="font-mono text-xs uppercase font-bold text-white tracking-wider">Navigation</p>
+          <div className="space-y-3 font-mono">
+            <p className="text-xs uppercase font-bold text-white tracking-wider">Navigation</p>
             <ul className="space-y-2 text-xs">
-              <li><a href="#features" className="hover:text-white transition-colors">Core Systems</a></li>
-              <li><a href="#live-demo" className="hover:text-white transition-colors">Interactive Radar</a></li>
-              <li><a href="#reviews" className="hover:text-white transition-colors">User Testimonials</a></li>
-              <li><a href="#creator" className="hover:text-white transition-colors">Founder Story</a></li>
-              <li><a href="#waitlist" className="hover:text-white transition-colors">Beta Terminal</a></li>
+              <li><a href="#showcase" className="hover:text-[#00F5D4] transition-colors">App Interface</a></li>
+              <li><a href="#features" className="hover:text-[#00F5D4] transition-colors">Core Systems</a></li>
+              <li><a href="#reviews" className="hover:text-[#00F5D4] transition-colors">User Testimonials</a></li>
+              <li><a href="#creator" className="hover:text-[#00F5D4] transition-colors">Founder Story</a></li>
+              <li><a href="#waitlist" className="hover:text-[#00F5D4] transition-colors">Early Access</a></li>
             </ul>
           </div>
 
           {/* Col 3: Status & Telemetry */}
-          <div className="space-y-3">
-            <p className="font-mono text-xs uppercase font-bold text-white tracking-wider">System Status</p>
-            <div className="p-3 rounded-xl bg-[#0F1018] border border-white/5 space-y-2 font-mono text-[11px]">
+          <div className="space-y-3 font-mono">
+            <p className="text-xs uppercase font-bold text-white tracking-wider">Telemetry</p>
+            <div className="p-3.5 rounded-xl bg-[#0B0C14] border border-white/[0.06] space-y-2 text-[11px]">
               <div className="flex items-center justify-between">
                 <span>RADAR ENGINE:</span>
                 <span className="text-[#00F5D4]">NOMINAL</span>
               </div>
               <div className="flex items-center justify-between">
-                <span>KINGSTON GRID:</span>
-                <span className="text-[#DFFE00]">ACTIVE</span>
+                <span>PROXIMITY GRID:</span>
+                <span className="text-[#00F5D4]">ACTIVE</span>
               </div>
               <div className="flex items-center justify-between">
                 <span>BUILD:</span>
-                <span className="text-gray-400">v1.0.0-PROD</span>
+                <span className="text-gray-400">v1.2.0-PROD</span>
               </div>
             </div>
           </div>
@@ -90,7 +90,7 @@ export default function Footer() {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-gray-500">
           <div className="flex items-center gap-1">
             <span>© {new Date().getFullYear()} Loco. Crafted with</span>
-            <Heart className="w-3.5 h-3.5 text-[#FF3366] fill-[#FF3366]" />
+            <Heart className="w-3.5 h-3.5 text-[#00F5D4] fill-[#00F5D4]" />
             <span>by Lore Chiepe.</span>
           </div>
 
@@ -98,7 +98,7 @@ export default function Footer() {
             <span className="hover:text-gray-400">WCAG 2.1 AA Compliant</span>
             <button
               onClick={scrollToTop}
-              className="flex items-center gap-1.5 text-gray-300 hover:text-white transition-colors"
+              className="flex items-center gap-1.5 text-gray-300 hover:text-[#00F5D4] transition-colors"
             >
               <span>TOP OF PAGE</span>
               <ArrowUp className="w-3.5 h-3.5" />

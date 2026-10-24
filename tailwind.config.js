@@ -9,21 +9,22 @@ export default {
     extend: {
       colors: {
         loco: {
-          bg: '#08080C',
-          surface: '#101118',
-          card: '#161722',
+          bg: '#07080B',
+          surface: '#0E0F16',
+          card: '#13141F',
           border: 'rgba(255, 255, 255, 0.08)',
-          'border-bright': 'rgba(145, 75, 241, 0.35)',
+          'border-bright': 'rgba(0, 245, 212, 0.35)',
           purple: {
             DEFAULT: '#914BF1',
             light: '#B27BFF',
             dark: '#6925C6',
             glow: 'rgba(145, 75, 241, 0.4)'
           },
-          neon: {
-            yellow: '#DFFE00',
-            cyan: '#00F5D4',
-            pink: '#F72585'
+          teal: {
+            DEFAULT: '#00F5D4',
+            light: '#5EEAD4',
+            dark: '#0D9488',
+            glow: 'rgba(0, 245, 212, 0.4)'
           }
         }
       },
@@ -33,8 +34,8 @@ export default {
         mono: ['JetBrains Mono', 'Fira Code', 'monospace']
       },
       animation: {
-        'marquee': 'marquee 28s linear infinite',
-        'marquee-reverse': 'marquee-reverse 28s linear infinite',
+        'marquee': 'marquee 30s linear infinite',
+        'marquee-reverse': 'marquee-reverse 30s linear infinite',
         'radar-sweep': 'sweep 4s linear infinite',
         'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
         'float': 'float 6s ease-in-out infinite',
@@ -54,7 +55,7 @@ export default {
         },
         float: {
           '0%, 100%': { transform: 'translateY(0px)' },
-          '50%': { transform: 'translateY(-10px)' },
+          '50%': { transform: 'translateY(-8px)' },
         }
       }
     },

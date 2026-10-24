@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Radio, Sparkles, Star, Menu, X, ArrowUpRight } from 'lucide-react';
+import { Star, Menu, X, ArrowUpRight, Radio } from 'lucide-react';
 
 export default function Navbar({ onOpenReviewModal }) {
   const [scrolled, setScrolled] = useState(false);
@@ -16,7 +16,7 @@ export default function Navbar({ onOpenReviewModal }) {
   return (
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
       scrolled 
-        ? 'bg-[#08080C]/90 backdrop-blur-md border-b border-white/10 py-3 shadow-2xl' 
+        ? 'bg-[#07080B]/90 backdrop-blur-xl border-b border-white/[0.08] py-3.5 shadow-2xl' 
         : 'bg-transparent py-5'
     }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
@@ -24,7 +24,7 @@ export default function Navbar({ onOpenReviewModal }) {
         {/* Brand & Telemetry Badge */}
         <div className="flex items-center gap-4">
           <a href="#" className="flex items-center gap-3 group focus:outline-none" aria-label="Loco Home">
-            <div className="relative w-10 h-10 rounded-xl bg-gradient-to-br from-[#914BF1] to-[#581C87] p-0.5 shadow-lg shadow-[#914BF1]/30 transition-transform group-hover:scale-105">
+            <div className="relative w-9 h-9 rounded-xl bg-gradient-to-br from-[#914BF1] to-[#12072B] p-0.5 shadow-md shadow-[#914BF1]/30 transition-transform group-hover:scale-105">
               <img 
                 src="/assets/Logo/Loca1.png" 
                 alt="Loco App Logo" 
@@ -36,49 +36,49 @@ export default function Navbar({ onOpenReviewModal }) {
               />
             </div>
             <div className="flex flex-col">
-              <span className="font-display font-black text-xl tracking-tight text-white flex items-center gap-1.5">
-                LOCO <span className="text-[10px] uppercase font-mono tracking-widest px-1.5 py-0.5 rounded bg-[#914BF1]/20 text-[#C084FC] border border-[#914BF1]/30">BETA</span>
+              <span className="font-display font-black text-xl tracking-tight text-white flex items-center gap-2">
+                LOCO <span className="text-[9px] uppercase font-mono tracking-widest px-2 py-0.5 rounded-full bg-[#00F5D4]/10 text-[#00F5D4] border border-[#00F5D4]/30">RADAR LIVE</span>
               </span>
             </div>
           </a>
 
           {/* Live Status Pill */}
-          <div className="hidden md:flex items-center gap-2 px-3 py-1 rounded-full bg-[#161722]/80 border border-white/10 text-xs text-gray-300 font-mono">
+          <div className="hidden lg:flex items-center gap-2 px-3 py-1 rounded-full bg-[#11121C]/80 border border-white/[0.08] text-[11px] text-gray-300 font-mono">
             <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#00F5D4] opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#00F5D4]"></span>
             </span>
-            <span>LIVE NETWORK: KINGSTON</span>
+            <span className="tracking-wide">PROXIMITY ENGINE: ONLINE</span>
           </div>
         </div>
 
         {/* Desktop Navigation Links */}
-        <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
-          <a href="#features" className="hover:text-white transition-colors">Features</a>
-          <a href="#live-demo" className="hover:text-white transition-colors">Interactive Radar</a>
-          <a href="#reviews" className="hover:text-white transition-colors flex items-center gap-1.5">
-            <Star className="w-4 h-4 text-[#DFFE00] fill-[#DFFE00]" />
+        <nav className="hidden md:flex items-center gap-8 text-xs uppercase tracking-wider font-mono text-gray-300">
+          <a href="#showcase" className="hover:text-[#00F5D4] transition-colors">App Interface</a>
+          <a href="#features" className="hover:text-[#00F5D4] transition-colors">Core Systems</a>
+          <a href="#reviews" className="hover:text-[#00F5D4] transition-colors flex items-center gap-1.5">
+            <Star className="w-3.5 h-3.5 text-[#00F5D4] fill-[#00F5D4]" />
             Reviews
           </a>
-          <a href="#creator" className="hover:text-white transition-colors">About Lore</a>
+          <a href="#creator" className="hover:text-[#00F5D4] transition-colors">About Lore</a>
         </nav>
 
         {/* Action Buttons */}
         <div className="hidden sm:flex items-center gap-3">
           <button
             onClick={onOpenReviewModal}
-            className="px-4 py-2 rounded-lg text-xs font-semibold text-white/90 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 transition-all flex items-center gap-2"
+            className="px-4 py-2 rounded-lg text-xs font-mono uppercase tracking-wider text-gray-300 hover:text-white bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] hover:border-[#00F5D4]/40 transition-all flex items-center gap-2"
           >
-            <Star className="w-3.5 h-3.5 text-[#DFFE00]" />
-            <span>Drop a Review</span>
+            <Star className="w-3.5 h-3.5 text-[#00F5D4]" />
+            <span>Drop Review</span>
           </button>
           
           <a
             href="#waitlist"
-            className="relative group px-5 py-2.5 rounded-lg text-xs font-bold uppercase tracking-wider bg-[#914BF1] hover:bg-[#8233E8] text-white shadow-lg shadow-[#914BF1]/30 hover:shadow-[#914BF1]/50 transition-all flex items-center gap-1.5"
+            className="relative group px-5 py-2.5 rounded-lg text-xs font-bold uppercase tracking-wider bg-gradient-to-r from-[#914BF1] to-[#7928CA] hover:from-[#8233E8] hover:to-[#6B21A8] text-white shadow-lg shadow-[#914BF1]/25 hover:shadow-[#914BF1]/40 transition-all flex items-center gap-1.5 border border-white/10"
           >
             <span>Get Early Access</span>
-            <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+            <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform text-[#00F5D4]" />
           </a>
         </div>
 
@@ -96,40 +96,40 @@ export default function Navbar({ onOpenReviewModal }) {
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-[#0D0E14] border-b border-white/10 px-4 pt-4 pb-6 space-y-4 animate-in fade-in slide-in-from-top-2">
+        <div className="md:hidden bg-[#0A0B12] border-b border-white/10 px-4 pt-4 pb-6 space-y-4 animate-in fade-in slide-in-from-top-2">
           <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-xs font-mono text-gray-300">
             <span className="w-2 h-2 rounded-full bg-[#00F5D4] animate-pulse"></span>
-            <span>NETWORK ACTIVE: QUEEN'S / KINGSTON</span>
+            <span>PROXIMITY RADAR: ONLINE</span>
           </div>
-          <div className="flex flex-col space-y-3 font-medium text-gray-300 text-sm">
+          <div className="flex flex-col space-y-3 font-mono text-gray-300 text-xs uppercase tracking-wider">
+            <a 
+              href="#showcase" 
+              onClick={() => setMobileMenuOpen(false)}
+              className="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-[#00F5D4] transition-colors"
+            >
+              App Interface
+            </a>
             <a 
               href="#features" 
               onClick={() => setMobileMenuOpen(false)}
-              className="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-white transition-colors"
+              className="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-[#00F5D4] transition-colors"
             >
-              Features & Systems
-            </a>
-            <a 
-              href="#live-demo" 
-              onClick={() => setMobileMenuOpen(false)}
-              className="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-white transition-colors"
-            >
-              Live Radar Demo
+              Core Systems
             </a>
             <a 
               href="#reviews" 
               onClick={() => setMobileMenuOpen(false)}
-              className="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-white transition-colors flex items-center justify-between"
+              className="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-[#00F5D4] transition-colors flex items-center justify-between"
             >
               <span>User Reviews</span>
-              <span className="text-xs px-2 py-0.5 rounded bg-[#DFFE00]/20 text-[#DFFE00] font-mono">4.9 ★</span>
+              <span className="text-[10px] px-2 py-0.5 rounded bg-[#00F5D4]/15 text-[#00F5D4]">4.9 ★</span>
             </a>
             <a 
               href="#creator" 
               onClick={() => setMobileMenuOpen(false)}
-              className="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-white transition-colors"
+              className="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-[#00F5D4] transition-colors"
             >
-              About The Creator (Lore Chiepe)
+              About The Creator
             </a>
           </div>
 
@@ -139,17 +139,17 @@ export default function Navbar({ onOpenReviewModal }) {
                 setMobileMenuOpen(false);
                 onOpenReviewModal();
               }}
-              className="w-full py-3 rounded-lg text-sm font-semibold text-center bg-white/10 hover:bg-white/15 text-white border border-white/10 flex items-center justify-center gap-2"
+              className="w-full py-3 rounded-lg text-xs font-mono uppercase tracking-wider text-center bg-white/[0.06] hover:bg-white/10 text-white border border-white/10 flex items-center justify-center gap-2"
             >
-              <Star className="w-4 h-4 text-[#DFFE00]" />
+              <Star className="w-4 h-4 text-[#00F5D4]" />
               Leave App Review
             </button>
             <a
               href="#waitlist"
               onClick={() => setMobileMenuOpen(false)}
-              className="w-full py-3 rounded-lg text-sm font-bold uppercase tracking-wider text-center bg-[#914BF1] text-white shadow-lg shadow-[#914BF1]/30"
+              className="w-full py-3 rounded-lg text-xs font-bold uppercase tracking-wider text-center bg-[#914BF1] text-white shadow-lg shadow-[#914BF1]/30 font-mono"
             >
-              Join Beta Waitlist
+              Join Early Access
             </a>
           </div>
         </div>

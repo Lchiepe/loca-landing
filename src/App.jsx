@@ -2,8 +2,8 @@ import React, { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import MarqueeTicker from './components/MarqueeTicker';
+import AppInterfaceShowcase from './components/AppInterfaceShowcase';
 import FeaturesSection from './components/FeaturesSection';
-import InteractiveMapDemo from './components/InteractiveMapDemo';
 import ReviewsSection from './components/ReviewsSection';
 import CreatorStory from './components/CreatorStory';
 import WaitlistSection from './components/WaitlistSection';
@@ -14,9 +14,9 @@ const INITIAL_REVIEWS = [
   {
     id: 1,
     name: 'Sarah Lin',
-    affiliation: "Queen's CS '25",
+    affiliation: 'Early Beta Tester',
     rating: 5,
-    comment: "The MyMap feature is an absolute game-changer for campus life. Instead of 20 unread WhatsApp messages asking who's at Stauffer Library, I just check the live radar. Zero noise, pure utility.",
+    comment: "The MyMap feature is an absolute game-changer. Instead of 20 unread group chat messages asking where everyone is hanging out, I just check the live radar. Zero noise, pure utility.",
     date: '2 days ago',
     verified: true,
     avatar: '/assets/images/avatar-1.png'
@@ -24,19 +24,19 @@ const INITIAL_REVIEWS = [
   {
     id: 2,
     name: 'Marcus Thorne',
-    affiliation: 'Kingston Local Explorer',
+    affiliation: 'Urban Explorer',
     rating: 5,
-    comment: 'Loco is what social media was always supposed to be before engagement algorithms ruined it. You actually discover what is happening on Princess St and down by the waterfront right now.',
+    comment: 'Loco is what social media was always supposed to be before engagement algorithms ruined it. You actually discover what is happening around your block and city in real time.',
     date: '3 days ago',
     verified: true,
     avatar: '/assets/images/avatar-2.png'
   },
   {
     id: 3,
-    name: 'Priya K.',
-    affiliation: "Queen's Student",
+    name: 'Priya Patel',
+    affiliation: 'Student Explorer',
     rating: 5,
-    comment: 'The hyperlocal news filter is brilliant. I get alerts about Queen’s campus events and tech talks without wading through algorithmic rage-bait. The violet and dark aesthetic is so clean.',
+    comment: 'The proximity radar is brilliant. I get alerts about nearby campus tech talks and gatherings without wading through algorithmic rage-bait. The violet and teal aesthetic is so sleek.',
     date: '1 week ago',
     verified: true,
     avatar: '/assets/images/avatar-3.png'
@@ -44,9 +44,9 @@ const INITIAL_REVIEWS = [
   {
     id: 4,
     name: 'Jordan Bell',
-    affiliation: 'CS / Software Cohort',
+    affiliation: 'Software Designer',
     rating: 5,
-    comment: 'Dropping a pin for our midterm study group took literally 2 taps. The real-time proximity tracking is snappy and doesn\'t drain your battery. Massive respect to Lore for building this solo!',
+    comment: 'Dropping a pin for our study group takes literally 2 taps. The real-time proximity tracking is snappy and doesn\'t drain battery. Massive respect to Lore for building this solo!',
     date: '1 week ago',
     verified: true,
     avatar: '/assets/images/avatar-4.png'
@@ -56,7 +56,7 @@ const INITIAL_REVIEWS = [
     name: 'Elena Rostova',
     affiliation: 'Beta Tester',
     rating: 5,
-    comment: 'Finally a social app that encourages people to leave the house. Looking forward to the full public release on iOS and Android!',
+    comment: 'Finally a social app that encourages people to leave the house. The in-app chat with location integration is super smooth on Android.',
     date: '2 weeks ago',
     verified: true,
     avatar: '/assets/images/avatar-5.png'
@@ -87,11 +87,11 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#08080C] text-[#F3F4F6] selection:bg-[#914BF1] selection:text-white">
+    <div className="min-h-screen bg-[#07080B] text-[#F3F4F6] selection:bg-[#00F5D4] selection:text-black font-sans">
       {/* Accessible skip link */}
       <a 
         href="#main-content" 
-        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 z-50 px-4 py-2 bg-[#DFFE00] text-black font-bold rounded-lg shadow-xl"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 z-50 px-4 py-2 bg-[#00F5D4] text-black font-bold rounded-lg shadow-xl font-mono text-xs uppercase"
       >
         Skip to main content
       </a>
@@ -103,8 +103,8 @@ export default function App() {
       <main id="main-content">
         <Hero onOpenReviewModal={() => setIsReviewModalOpen(true)} />
         <MarqueeTicker />
+        <AppInterfaceShowcase />
         <FeaturesSection />
-        <InteractiveMapDemo />
         <ReviewsSection 
           reviews={reviews} 
           onOpenReviewModal={() => setIsReviewModalOpen(true)} 

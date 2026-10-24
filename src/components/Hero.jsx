@@ -1,21 +1,39 @@
 import React, { useState } from 'react';
-import { MapPin, Navigation, Users, Bell, Sparkles, ArrowRight, Star, ShieldCheck, Zap } from 'lucide-react';
+import { ArrowRight, Star, ShieldCheck, Zap, Layers, MessageSquare, Compass, User } from 'lucide-react';
 
 export default function Hero({ onOpenReviewModal }) {
-  const [activePin, setActivePin] = useState(null);
+  const [activeScreen, setActiveScreen] = useState('map');
 
-  const mockPins = [
-    { id: 1, name: 'Maya K.', action: 'Studying @ Stauffer Library', distance: '120m away', avatar: '/assets/images/avatar-1.png', top: '24%', left: '30%' },
-    { id: 2, name: 'Campus Tech Mixer', action: 'Pinned by Queen\'s CS', distance: '450m away', avatar: '/assets/images/marker-1.png', top: '48%', left: '68%' },
-    { id: 3, name: 'Liam & Jordan', action: 'Grabbing coffee @ Coffee Way', distance: '300m away', avatar: '/assets/images/avatar-3.png', top: '70%', left: '36%' },
-  ];
+  const screens = {
+    map: {
+      title: 'MyMap Radar',
+      tag: 'REAL-TIME GEO LOCATION',
+      image: '/assets/screenshots/screen_map.png',
+      caption: 'Interactive map broadcasting friend proximity & pinned spots in real time.',
+      pill: 'LIVE PINS'
+    },
+    chat: {
+      title: 'In-App Messenger',
+      tag: 'GROUP & DIRECT SYNC',
+      image: '/assets/screenshots/screen_chat.png',
+      caption: 'Direct coordination, chat channels, and instant location invite drops.',
+      pill: 'ENCRYPTED'
+    },
+    profile: {
+      title: 'Profile & Moments',
+      tag: 'IDENTITY & DISCOVERY',
+      image: '/assets/screenshots/screen_profile.png',
+      caption: 'Curate your active circles, saved destinations, and personal radius.',
+      pill: 'CUSTOM RADAR'
+    }
+  };
 
   return (
-    <section className="relative min-h-screen pt-32 pb-20 flex items-center justify-center overflow-hidden bg-grid-pattern">
-      {/* Ambient background glows */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#914BF1]/20 rounded-full blur-[140px] pointer-events-none -z-10" />
-      <div className="absolute top-1/3 right-10 w-[350px] h-[350px] bg-[#DFFE00]/10 rounded-full blur-[120px] pointer-events-none -z-10" />
-      <div className="absolute bottom-10 left-10 w-[400px] h-[400px] bg-[#00F5D4]/10 rounded-full blur-[130px] pointer-events-none -z-10" />
+    <section className="relative min-h-screen pt-32 pb-24 flex items-center justify-center overflow-hidden bg-grid-pattern">
+      {/* Ambient background glows with sleek violet & teal */}
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-[#914BF1]/15 rounded-full blur-[150px] pointer-events-none -z-10" />
+      <div className="absolute top-1/3 right-10 w-[450px] h-[450px] bg-[#00F5D4]/10 rounded-full blur-[140px] pointer-events-none -z-10" />
+      <div className="absolute bottom-10 left-10 w-[400px] h-[400px] bg-[#914BF1]/10 rounded-full blur-[130px] pointer-events-none -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
@@ -24,217 +42,154 @@ export default function Hero({ onOpenReviewModal }) {
           <div className="lg:col-span-7 flex flex-col space-y-6 text-left">
             
             {/* Telemetry pill */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#161722] border border-white/10 w-fit">
-              <span className="w-2 h-2 rounded-full bg-[#DFFE00] animate-pulse"></span>
-              <span className="text-xs font-mono font-bold tracking-wider uppercase text-gray-300">
-                KINGSTON BETA // 44.2253° N, 76.4951° W
+            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#11121C] border border-white/[0.08] w-fit shadow-sm">
+              <span className="w-2 h-2 rounded-full bg-[#00F5D4] animate-pulse"></span>
+              <span className="text-[11px] font-mono tracking-widest uppercase text-gray-300">
+                PROXIMITY ENGINE // LIVE RADAR ACTIVE
               </span>
             </div>
 
-            {/* Giant Bold Headline (Lando Norris style) */}
-            <h1 className="font-display font-black text-5xl sm:text-6xl md:text-7xl lg:text-7xl tracking-tighter uppercase leading-[0.95]">
+            {/* Giant Bold Headline */}
+            <h1 className="font-display font-black text-5xl sm:text-6xl md:text-7xl lg:text-7xl tracking-tighter uppercase leading-[0.94]">
               <span className="block text-white">THE PULSE OF</span>
               <span className="block text-gradient">YOUR CITY.</span>
               <span className="block text-white/90">IN REAL TIME.</span>
             </h1>
 
             {/* Subtitle */}
-            <p className="text-lg sm:text-xl text-gray-300 max-w-xl font-normal leading-relaxed">
+            <p className="text-base sm:text-lg text-gray-300 max-w-xl font-normal leading-relaxed">
               Step outside the algorithm. <strong className="text-white font-semibold">LOCO</strong> connects you to real people, live events, and spontaneous plans pinned directly onto the map of your campus and city.
             </p>
 
-            {/* CTAs & Social Proof */}
+            {/* CTAs */}
             <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
               <a
                 href="#waitlist"
-                className="px-8 py-4 rounded-xl bg-[#914BF1] hover:bg-[#802fe6] text-white font-bold text-sm uppercase tracking-wider shadow-xl shadow-[#914BF1]/30 hover:shadow-[#914BF1]/50 transition-all flex items-center justify-center gap-3 group"
+                className="px-8 py-4 rounded-xl bg-gradient-to-r from-[#914BF1] to-[#7928CA] hover:from-[#8233E8] hover:to-[#6B21A8] text-white font-bold text-xs uppercase tracking-widest shadow-xl shadow-[#914BF1]/30 hover:shadow-[#914BF1]/50 transition-all flex items-center justify-center gap-3 group border border-white/10"
               >
                 <span>Request Early Access</span>
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform text-[#00F5D4]" />
               </a>
 
               <button
                 onClick={onOpenReviewModal}
-                className="px-6 py-4 rounded-xl bg-[#161722] hover:bg-[#1C1D2A] border border-white/10 hover:border-[#914BF1]/40 text-gray-200 font-medium text-sm transition-all flex items-center justify-center gap-2.5"
+                className="px-6 py-4 rounded-xl bg-[#11121D] hover:bg-[#161725] border border-white/[0.08] hover:border-[#00F5D4]/40 text-gray-200 font-mono text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2.5"
               >
-                <Star className="w-4 h-4 text-[#DFFE00] fill-[#DFFE00]" />
-                <span>Submit App Feedback</span>
+                <Star className="w-4 h-4 text-[#00F5D4] fill-[#00F5D4]" />
+                <span>Submit Feedback</span>
               </button>
             </div>
 
-            {/* Proof Metric Bar */}
-            <div className="pt-6 border-t border-white/10 grid grid-cols-3 gap-4 max-w-lg">
+            {/* Telemetry Metric Bar */}
+            <div className="pt-6 border-t border-white/[0.08] grid grid-cols-3 gap-6 max-w-lg">
               <div>
                 <p className="font-display font-extrabold text-2xl text-white">0%</p>
-                <p className="text-xs text-gray-400 uppercase font-mono tracking-wider">Algorithmic Feed</p>
+                <p className="text-[10px] text-gray-400 uppercase font-mono tracking-wider mt-0.5">Algorithmic Feed</p>
               </div>
               <div>
-                <p className="font-display font-extrabold text-2xl text-[#DFFE00]">Real-Time</p>
-                <p className="text-xs text-gray-400 uppercase font-mono tracking-wider">Proximity Radar</p>
+                <p className="font-display font-extrabold text-2xl text-[#00F5D4]">Sub-100ms</p>
+                <p className="text-[10px] text-gray-400 uppercase font-mono tracking-wider mt-0.5">Radar Latency</p>
               </div>
               <div>
-                <p className="font-display font-extrabold text-2xl text-[#00F5D4]">4.9 / 5.0</p>
-                <p className="text-xs text-gray-400 uppercase font-mono tracking-wider">Tester Rating</p>
+                <p className="font-display font-extrabold text-2xl text-white">4.9 / 5.0</p>
+                <p className="text-[10px] text-gray-400 uppercase font-mono tracking-wider mt-0.5">Tester Rating</p>
               </div>
             </div>
 
           </div>
 
-          {/* Right Column: High-Tech Phone Mockup with Live Radar Animation */}
-          <div className="lg:col-span-5 flex justify-center items-center relative">
+          {/* Right Column: Sleek Phone Mockup displaying Real App Screenshots */}
+          <div className="lg:col-span-5 flex flex-col items-center relative">
             
+            {/* Interactive Screen Selector Pills */}
+            <div className="mb-4 flex items-center gap-1.5 p-1 rounded-xl bg-[#11121C]/90 border border-white/[0.08] backdrop-blur-md shadow-lg z-20">
+              <button
+                onClick={() => setActiveScreen('map')}
+                className={`px-3 py-1.5 rounded-lg text-[11px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
+                  activeScreen === 'map'
+                    ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
+                    : 'text-gray-400 hover:text-white'
+                }`}
+              >
+                <Compass className="w-3.5 h-3.5" />
+                <span>MyMap</span>
+              </button>
+
+              <button
+                onClick={() => setActiveScreen('chat')}
+                className={`px-3 py-1.5 rounded-lg text-[11px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
+                  activeScreen === 'chat'
+                    ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
+                    : 'text-gray-400 hover:text-white'
+                }`}
+              >
+                <MessageSquare className="w-3.5 h-3.5" />
+                <span>Chat</span>
+              </button>
+
+              <button
+                onClick={() => setActiveScreen('profile')}
+                className={`px-3 py-1.5 rounded-lg text-[11px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
+                  activeScreen === 'profile'
+                    ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
+                    : 'text-gray-400 hover:text-white'
+                }`}
+              >
+                <User className="w-3.5 h-3.5" />
+                <span>Profile</span>
+              </button>
+            </div>
+
             {/* Glowing Backdrop Frame */}
-            <div className="relative w-full max-w-[340px] sm:max-w-[360px] aspect-[9/19] rounded-[48px] p-3.5 bg-gradient-to-b from-[#2D2F3F] via-[#12131C] to-[#0A0A0E] shadow-2xl shadow-[#914BF1]/30 border-2 border-white/15">
+            <div className="relative w-full max-w-[320px] sm:max-w-[340px] aspect-[9/19.5] rounded-[48px] p-3 bg-gradient-to-b from-[#2B2D3D] via-[#10111A] to-[#08080C] shadow-2xl shadow-[#914BF1]/25 border-2 border-white/[0.12] transition-all">
               
-              {/* Phone Inner Bezel & Screen */}
-              <div className="relative w-full h-full rounded-[38px] bg-[#0A0B10] overflow-hidden flex flex-col justify-between border border-white/10">
+              {/* Phone Inner Bezel & Real Screenshot Screen */}
+              <div className="relative w-full h-full rounded-[38px] bg-black overflow-hidden flex flex-col justify-between border border-white/10 group">
                 
-                {/* Dynamic Island */}
-                <div className="absolute top-2.5 left-1/2 -translate-x-1/2 w-28 h-5 bg-black rounded-full z-40 flex items-center justify-between px-2.5">
-                  <div className="w-2 h-2 rounded-full bg-[#12131C]"></div>
-                  <div className="w-2 h-2 rounded-full bg-[#00F5D4]/80 animate-pulse"></div>
+                {/* Dynamic Island Notch */}
+                <div className="absolute top-2.5 left-1/2 -translate-x-1/2 w-24 h-4 bg-black rounded-full z-40 flex items-center justify-between px-2 border border-white/10">
+                  <div className="w-1.5 h-1.5 rounded-full bg-[#1A1B28]"></div>
+                  <div className="w-1.5 h-1.5 rounded-full bg-[#00F5D4] animate-pulse"></div>
                 </div>
 
-                {/* In-App Header */}
-                <div className="relative z-30 pt-9 pb-3 px-4 bg-gradient-to-b from-[#0A0B10] via-[#0A0B10]/80 to-transparent flex items-center justify-between">
-                  <div className="flex items-center gap-2">
-                    <img 
-                      src="/assets/Logo/Loca1.png" 
-                      alt="Loca" 
-                      className="w-6 h-6 object-contain"
-                      onError={(e) => { e.target.src = '/assets/images/logo.png'; }}
-                    />
-                    <span className="font-display font-bold text-sm tracking-wide text-white">MYMAP</span>
+                {/* Actual App Screenshot Image */}
+                <div className="relative w-full h-full overflow-hidden bg-black flex items-center justify-center">
+                  <img
+                    key={activeScreen}
+                    src={screens[activeScreen].image}
+                    alt={screens[activeScreen].title}
+                    className="w-full h-full object-cover object-top animate-in fade-in zoom-in-95 duration-300"
+                    onError={(e) => {
+                      e.target.onerror = null;
+                      e.target.src = '/assets/images/logo.png';
+                    }}
+                  />
+                  {/* Subtle glass reflection overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/[0.03] to-white/[0.08] pointer-events-none"></div>
+                </div>
+
+                {/* In-Screen Floating Telemetry Pill */}
+                <div className="absolute bottom-3 left-3 right-3 z-30 bg-[#0E0F18]/90 backdrop-blur-md px-3 py-2 rounded-xl border border-white/10 flex items-center justify-between shadow-lg">
+                  <div className="text-left">
+                    <p className="text-[10px] font-bold text-white uppercase font-mono">{screens[activeScreen].title}</p>
+                    <p className="text-[8px] text-gray-400 font-mono truncate max-w-[170px]">{screens[activeScreen].tag}</p>
                   </div>
-                  <span className="px-2 py-0.5 rounded-full text-[10px] font-mono bg-[#914BF1]/20 text-[#C084FC] border border-[#914BF1]/30">
-                    LIVE
+                  <span className="text-[9px] font-mono px-1.5 py-0.5 rounded bg-[#00F5D4]/15 text-[#00F5D4] border border-[#00F5D4]/30">
+                    {screens[activeScreen].pill}
                   </span>
-                </div>
-
-                {/* Simulated Interactive Radar Map Canvas */}
-                <div className="relative flex-1 w-full overflow-hidden bg-[#07080D]">
-                  
-                  {/* Subtle Map Grid lines */}
-                  <div className="absolute inset-0 bg-grid-pattern opacity-40"></div>
-
-                  {/* Concentric Radar Rings emitting from user */}
-                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 rounded-full border border-[#914BF1]/30 pointer-events-none animate-ping"></div>
-                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 h-72 rounded-full border border-[#914BF1]/20 pointer-events-none"></div>
-                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 rounded-full border border-white/5 pointer-events-none"></div>
-
-                  {/* Radar Sweeping Beam */}
-                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 pointer-events-none">
-                    <div className="w-full h-full rounded-full animate-radar-sweep bg-gradient-to-tr from-transparent via-[#914BF1]/10 to-[#914BF1]/30 [mask-image:radial-gradient(circle,black_50%,transparent_70%)]"></div>
-                  </div>
-
-                  {/* Center User Marker */}
-                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 flex flex-col items-center">
-                    <div className="relative">
-                      <div className="w-10 h-10 rounded-full bg-[#914BF1] p-1 shadow-lg shadow-[#914BF1] flex items-center justify-center animate-bounce">
-                        <img 
-                          src="/assets/images/myMarker.png" 
-                          alt="You" 
-                          className="w-full h-full object-contain" 
-                          onError={(e) => { e.target.src = '/assets/Logo/Loca1.png'; }}
-                        />
-                      </div>
-                      <span className="absolute -bottom-1 -right-1 w-3 h-3 rounded-full bg-[#00F5D4] border-2 border-black"></span>
-                    </div>
-                    <span className="mt-1 px-2 py-0.5 rounded bg-black/80 backdrop-blur-sm text-[9px] font-mono font-bold text-white uppercase border border-white/10">
-                      YOU (HQ)
-                    </span>
-                  </div>
-
-                  {/* Dynamic Interactive Surrounding Pins */}
-                  {mockPins.map((pin) => (
-                    <div
-                      key={pin.id}
-                      style={{ top: pin.top, left: pin.left }}
-                      className="absolute z-20 -translate-x-1/2 -translate-y-1/2 cursor-pointer transition-transform hover:scale-110"
-                      onClick={() => setActivePin(activePin?.id === pin.id ? null : pin)}
-                    >
-                      <div className="relative group">
-                        <div className="w-8 h-8 rounded-full bg-[#181926] border-2 border-[#DFFE00] p-0.5 shadow-md flex items-center justify-center overflow-hidden">
-                          <img 
-                            src={pin.avatar} 
-                            alt={pin.name} 
-                            className="w-full h-full object-cover" 
-                            onError={(e) => { e.target.src = '/assets/images/avatar-1.png'; }}
-                          />
-                        </div>
-                        <span className="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-[#DFFE00] animate-ping"></span>
-                      </div>
-                    </div>
-                  ))}
-
-                  {/* Active Pin Popover Card */}
-                  {activePin && (
-                    <div className="absolute bottom-4 left-3 right-3 z-30 bg-[#161724]/95 backdrop-blur-md p-3 rounded-xl border border-[#914BF1]/40 shadow-xl animate-in fade-in slide-in-from-bottom-2">
-                      <div className="flex items-center justify-between">
-                        <div className="flex items-center gap-2">
-                          <img 
-                            src={activePin.avatar} 
-                            alt="" 
-                            className="w-7 h-7 rounded-full object-cover border border-[#914BF1]"
-                            onError={(e) => { e.target.src = '/assets/images/avatar-1.png'; }}
-                          />
-                          <div>
-                            <p className="text-xs font-bold text-white leading-none">{activePin.name}</p>
-                            <p className="text-[10px] text-gray-400">{activePin.action}</p>
-                          </div>
-                        </div>
-                        <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-[#914BF1]/30 text-[#DFFE00]">
-                          {activePin.distance}
-                        </span>
-                      </div>
-                    </div>
-                  )}
-
-                  {/* Default Live Event Floater if no pin tapped */}
-                  {!activePin && (
-                    <div className="absolute bottom-4 left-3 right-3 z-30 bg-[#12131D]/90 backdrop-blur-md p-2.5 rounded-xl border border-white/10 flex items-center justify-between">
-                      <div className="flex items-center gap-2">
-                        <div className="w-6 h-6 rounded-lg bg-[#914BF1]/30 flex items-center justify-center text-xs">
-                          📍
-                        </div>
-                        <div className="text-left">
-                          <p className="text-[11px] font-bold text-white leading-tight">Queen's CS Meetup</p>
-                          <p className="text-[9px] text-[#00F5D4] font-mono">14 students attending now</p>
-                        </div>
-                      </div>
-                      <span className="text-[10px] font-bold text-[#DFFE00] font-mono">JOIN</span>
-                    </div>
-                  )}
-
-                </div>
-
-                {/* In-App Bottom Navigation Mockup */}
-                <div className="relative z-30 px-6 py-3 bg-[#0D0E15] border-t border-white/10 flex items-center justify-between text-gray-400">
-                  <div className="flex flex-col items-center gap-0.5 text-[#914BF1]">
-                    <Navigation className="w-4 h-4" />
-                    <span className="text-[8px] font-bold font-mono">MAP</span>
-                  </div>
-                  <div className="flex flex-col items-center gap-0.5 hover:text-white">
-                    <Users className="w-4 h-4" />
-                    <span className="text-[8px] font-mono">CREW</span>
-                  </div>
-                  <div className="flex flex-col items-center gap-0.5 hover:text-white">
-                    <Bell className="w-4 h-4" />
-                    <span className="text-[8px] font-mono">PULSE</span>
-                  </div>
                 </div>
 
               </div>
             </div>
 
-            {/* Floating Badge (Lando-style high-impact metric) */}
-            <div className="hidden sm:flex absolute -bottom-6 -left-8 bg-[#12131E]/95 backdrop-blur-md p-4 rounded-2xl border border-white/10 shadow-2xl flex items-center gap-3 animate-float">
-              <div className="w-10 h-10 rounded-xl bg-[#DFFE00]/10 border border-[#DFFE00]/30 flex items-center justify-center text-[#DFFE00]">
-                <Zap className="w-5 h-5 fill-[#DFFE00]" />
+            {/* Floating Sleek Badge */}
+            <div className="hidden sm:flex absolute -bottom-5 -left-8 bg-[#10111B]/95 backdrop-blur-xl p-3.5 rounded-2xl border border-white/[0.08] shadow-2xl items-center gap-3 animate-float">
+              <div className="w-9 h-9 rounded-xl bg-[#00F5D4]/10 border border-[#00F5D4]/30 flex items-center justify-center text-[#00F5D4]">
+                <Zap className="w-4 h-4" />
               </div>
               <div className="text-left">
-                <p className="text-xs font-mono uppercase text-gray-400">Instant Pinning</p>
-                <p className="text-sm font-bold text-white">Zero Clutter, 100% Real Life</p>
+                <p className="text-[10px] font-mono uppercase text-gray-400">Live Telemetry</p>
+                <p className="text-xs font-bold text-white">Genuine App Interface</p>
               </div>
             </div>
 
