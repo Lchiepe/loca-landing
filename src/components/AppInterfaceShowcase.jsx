@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Sparkles, Eye, ShieldCheck, MapPin, MessageSquare, UserCheck, Smartphone } from 'lucide-react';
+import { Smartphone, Sparkles, MapPin, MessageSquare, Users, Calendar } from 'lucide-react';
 
 export default function AppInterfaceShowcase() {
   const [selectedIdx, setSelectedIdx] = useState(0);
@@ -9,7 +9,7 @@ export default function AppInterfaceShowcase() {
       id: 'map',
       title: 'MyMap Radar & Live Grid',
       category: 'NAVIGATION & PROXIMITY',
-      image: '/assets/screenshots/screen_mymap_live.png',
+      image: '/assets/screenshots/clean_map_radar.png',
       description: 'The core MyMap view showing live friend proximity with custom avatars, searched destinations, and real-time pinned hotspots without algorithmic feed noise.',
       highlights: [
         'Native Google Maps dark mode clustering',
@@ -18,39 +18,39 @@ export default function AppInterfaceShowcase() {
       ]
     },
     {
-      id: 'explore',
-      title: 'Discover & Event Categories',
-      category: 'COMMUNITY & ACTIVITIES',
-      image: '/assets/screenshots/screen_live.png',
-      description: 'Browse what is actively happening around you. Instant filters for Gaming, Sports, Tech, and Local Expos with venue dates and direct calendar sync.',
+      id: 'events',
+      title: 'Metropolitan Events & Pulse',
+      category: 'COMMUNITY & DISCOVERY',
+      image: '/assets/screenshots/clean_toronto_events.png',
+      description: 'Curated real-time event radar in major metropolitan hubs like Downtown Toronto and New York. Search and filter across Art, Photography, Tech, and Nightlife with venue locations and times.',
       highlights: [
         'Curated proximity event aggregator',
-        'Multi-category filtering (Tech, Sports, Gaming)',
-        'Direct directions and attendee coordination'
+        'Multi-category filtering (Art, Photography, Tech, Sports)',
+        'Direct venue addresses and instant calendar add'
       ]
     },
     {
-      id: 'chat',
-      title: 'In-App Messenger & Channels',
-      category: 'COMMUNICATION ENGINE',
-      image: '/assets/screenshots/screen_chats_live.png',
-      description: 'Seamless group chats and direct messaging integrated with live geolocation markers, letting you plan and meet without juggling five different messaging apps.',
+      id: 'community',
+      title: 'Community & Account Circles',
+      category: 'MEMBERS & GENERIC PROFILES',
+      image: '/assets/screenshots/clean_community_members.png',
+      description: 'Discover nearby accounts and mutuals (Emily Brown, Thomas Lee, Pierre, Jack Roy) matching your exact community interests and hobbies.',
       highlights: [
-        'Real-time messaging channels',
-        'Location attachment and shared pins',
-        'Fast response and zero notification clutter'
+        'Interest tag matching (#music, #clubs, #science, #gaming)',
+        'Direct 1-tap friend requests and messaging',
+        'Transparent community networking without feed manipulation'
       ]
     },
     {
-      id: 'profile',
-      title: 'Profile & Circle Security',
-      category: 'IDENTITY & PRIVACY',
-      image: '/assets/screenshots/screen_profile_live.png',
-      description: 'Total control over your social presence. Toggle your visibility radius, manage your private circles, and customize who discovers your radar.',
+      id: 'friends',
+      title: 'Active Meetups & Friend Feed',
+      category: 'SPONTANEOUS COORDINATION',
+      image: '/assets/screenshots/clean_friends_feed.png',
+      description: 'See which friends are exploring events, add tickets directly, and coordinate where everyone is meeting without chaotic group chat threads.',
       highlights: [
-        'Granular privacy and radius controls',
-        'Saved favorite destinations and moments',
-        'Clean, distraction-free profile layout'
+        'Instant friend activity presence',
+        '1-tap event ticket and planner integration',
+        'Direct coordinate sharing with loved ones'
       ]
     }
   ];
@@ -73,7 +73,7 @@ export default function AppInterfaceShowcase() {
             INSIDE THE <span className="text-teal-gradient">LOCA APP.</span>
           </h2>
           <p className="mt-4 text-gray-400 text-sm sm:text-base leading-relaxed">
-            Direct captures from the active mobile build running on Android & iOS. Designed with Flutter for fluid 60fps performance.
+            Direct captures from the active mobile build running on Android & iOS. Designed with Flutter for fluid 60fps performance across major cities.
           </p>
 
           {/* Interactive Screen Tabs */}
@@ -131,7 +131,7 @@ export default function AppInterfaceShowcase() {
             </div>
           </div>
 
-          {/* Device Frame with Real Screenshot */}
+          {/* Device Frame with Clean Real Screenshot */}
           <div className="lg:col-span-6 flex justify-center items-center order-1 lg:order-2">
             <div className="relative w-full max-w-[320px] sm:max-w-[340px] aspect-[9/19.5] rounded-[48px] p-3.5 bg-gradient-to-b from-[#2C2E3E] via-[#12131E] to-[#08080C] shadow-2xl shadow-[#00F5D4]/15 border-2 border-white/[0.12] transition-all">
               
@@ -143,7 +143,7 @@ export default function AppInterfaceShowcase() {
                   <div className="w-1.5 h-1.5 rounded-full bg-[#00F5D4] animate-pulse"></div>
                 </div>
 
-                {/* Screenshot */}
+                {/* Screenshot (Zero status bar clutter) */}
                 <img
                   key={screens[selectedIdx].id}
                   src={screens[selectedIdx].image}

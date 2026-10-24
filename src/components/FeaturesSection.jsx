@@ -1,5 +1,5 @@
 import React from 'react';
-import { Compass, Calendar, Newspaper, ArrowUpRight, Sparkles, MapPin, Share2 } from 'lucide-react';
+import { Compass, Calendar, Newspaper, ArrowUpRight, Sparkles, MapPin, Share2, Users } from 'lucide-react';
 
 export default function FeaturesSection() {
   const features = [
@@ -8,30 +8,30 @@ export default function FeaturesSection() {
       title: 'Interactive MyMap & Radar',
       tag: 'REAL-TIME PROXIMITY',
       description: 'Connect directly with the heartbeat of your city. Powered by Google Maps engine, MyMap allows you to broadcast your live radar, explore active hotspots, and meet friends naturally without awkward "where are you?" texts.',
-      screenshot: '/assets/screenshots/screen_mymap_live.png',
+      screenshot: '/assets/screenshots/clean_map_radar.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
       stats: 'Sub-second Radar Updates',
-      caption: 'Actual MyMap Live Interface'
+      caption: 'MyMap Dark Mode Radar'
     },
     {
       sys: '02',
-      title: 'Real-Time In-App Messenger',
-      tag: 'SPONTANEOUS COORDINATION',
-      description: 'Keep your crew informed about your plans. Send instant invites to pinned places or share destinations with friends. Seamlessly transition from a chat conversation to meeting up in the physical world.',
-      screenshot: '/assets/screenshots/screen_chats_live.png',
+      title: 'Community Interest Circles',
+      tag: 'GENERIC ACCOUNTS & MUTUALS',
+      description: 'Find friends and community members (Emily, Thomas, Pierre, Jack) who share your exact hobbies and passion tags (#music, #clubs, #science, #gaming). Instant 1-tap messaging and coordinate sharing.',
+      screenshot: '/assets/screenshots/clean_community_members.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
-      stats: 'Instant Pin Drops & Sync',
-      caption: 'Actual In-App Chat Interface'
+      stats: 'Interest-Driven Connection',
+      caption: 'Community & Interest Tag Discovery'
     },
     {
       sys: '03',
-      title: 'Explore Curated Activities',
-      tag: 'IDENTITY & DISCOVERY',
-      description: 'Discover popular local events categorized by sports, tech, gaming, and nightlife. Complete control over your location privacy—choose when to broadcast your radar and who sees your proximity.',
-      screenshot: '/assets/screenshots/screen_live.png',
+      title: 'Curated Metropolitan Pulse',
+      tag: 'METROPOLITAN HUBS',
+      description: 'Discover popular local events categorized by Art, Photography, Sports, Gaming, and Nightlife in major centers like Downtown Toronto and New York. Know what is happening before stepping out the door.',
+      screenshot: '/assets/screenshots/clean_toronto_events.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
-      stats: '100% Privacy-First Architecture',
-      caption: 'Actual Explore Feed'
+      stats: 'Zero Algorithmic Rage-Bait',
+      caption: 'Downtown Event Aggregator'
     }
   ];
 
@@ -58,7 +58,7 @@ export default function FeaturesSection() {
           </p>
         </div>
 
-        {/* Feature Cards Grid with Actual Screenshots */}
+        {/* Feature Cards Grid with Clean Screenshots */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {features.map((item, idx) => (
             <div
@@ -76,12 +76,12 @@ export default function FeaturesSection() {
                   </span>
                 </div>
 
-                {/* Real App Screenshot Preview Frame */}
-                <div className="relative h-60 w-full rounded-2xl bg-black border border-white/10 overflow-hidden mb-6 group-hover:border-[#00F5D4]/40 transition-colors shadow-inner">
+                {/* Real App Screenshot Preview Frame (Zero status bar clutter) */}
+                <div className="relative h-60 w-full rounded-2xl bg-[#090A12] border border-white/10 overflow-hidden mb-6 group-hover:border-[#00F5D4]/40 transition-colors shadow-inner">
                   <img
                     src={item.screenshot}
                     alt={item.title}
-                    className="w-full h-full object-cover object-top filter brightness-90 group-hover:brightness-100 transition-all duration-300 group-hover:scale-105"
+                    className="w-full h-full object-cover object-top filter brightness-95 group-hover:brightness-100 transition-all duration-300 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-3">
                     <span className="text-[10px] font-mono text-[#00F5D4] bg-black/60 px-2 py-0.5 rounded backdrop-blur-sm border border-white/10">

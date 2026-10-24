@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowRight, Star, ShieldCheck, Zap, Layers, MessageSquare, Compass, User, Sparkles } from 'lucide-react';
+import { ArrowRight, Star, ShieldCheck, Zap, Layers, MessageSquare, Compass, User, Sparkles, Users } from 'lucide-react';
 
 export default function Hero({ onOpenReviewModal }) {
   const [activeScreen, setActiveScreen] = useState('map');
@@ -7,31 +7,31 @@ export default function Hero({ onOpenReviewModal }) {
   const screens = {
     map: {
       title: 'MyMap Radar',
-      tag: 'REAL-TIME GEO LOCATION',
-      image: '/assets/screenshots/screen_mymap_live.png',
+      tag: 'REAL-TIME PROXIMITY',
+      image: '/assets/screenshots/clean_map_radar.png',
       caption: 'Live location radar with custom user avatars, search bar, and pinned hangout spots.',
       pill: 'RADAR ACTIVE'
     },
-    home: {
-      title: 'Discover & Popular Events',
-      tag: 'COMMUNITY FEED',
-      image: '/assets/screenshots/screen_live.png',
-      caption: 'Explore curated events by category (Sports, Gaming, Tech) in your immediate area.',
+    events: {
+      title: 'Downtown Events (Toronto)',
+      tag: 'METROPOLITAN PULSE',
+      image: '/assets/screenshots/clean_toronto_events.png',
+      caption: 'Explore curated events by category (Art, Photography, Tech, Sports) across major metropolitan hubs.',
       pill: 'LIVE EXPLORE'
+    },
+    community: {
+      title: 'Community & Interests',
+      tag: 'GENERIC CIRCLES',
+      image: '/assets/screenshots/clean_community_members.png',
+      caption: 'Discover nearby accounts (Emily, Thomas, Pierre, Jack) matching your exact interest tags.',
+      pill: 'COMMUNITIES'
     },
     chats: {
       title: 'In-App Messenger',
-      tag: 'REAL-TIME CHAT',
-      image: '/assets/screenshots/screen_chats_live.png',
+      tag: 'DIRECT COORDINATION',
+      image: '/assets/screenshots/clean_chats_inbox.png',
       caption: 'Direct group messages and location drops without switching between apps.',
       pill: 'DIRECT SYNC'
-    },
-    profile: {
-      title: 'Profile & Presence',
-      tag: 'IDENTITY & PRIVACY',
-      image: '/assets/screenshots/screen_profile_live.png',
-      caption: 'Complete control over your visibility, radius, and saved hotspots.',
-      pill: 'CUSTOM CIRCLE'
     }
   };
 
@@ -98,8 +98,8 @@ export default function Hero({ onOpenReviewModal }) {
                 <p className="text-[10px] text-gray-400 uppercase font-mono tracking-wider mt-0.5">Radar Latency</p>
               </div>
               <div>
-                <p className="font-display font-extrabold text-2xl text-white">4.9 / 5.0</p>
-                <p className="text-[10px] text-gray-400 uppercase font-mono tracking-wider mt-0.5">Tester Rating</p>
+                <p className="font-display font-extrabold text-2xl text-white">Live Grid</p>
+                <p className="text-[10px] text-gray-400 uppercase font-mono tracking-wider mt-0.5">Physical Proximity</p>
               </div>
             </div>
 
@@ -123,15 +123,27 @@ export default function Hero({ onOpenReviewModal }) {
               </button>
 
               <button
-                onClick={() => setActiveScreen('home')}
+                onClick={() => setActiveScreen('events')}
                 className={`px-3 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
-                  activeScreen === 'home'
+                  activeScreen === 'events'
                     ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
                     : 'text-gray-400 hover:text-white'
                 }`}
               >
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>Explore</span>
+                <span>Events</span>
+              </button>
+
+              <button
+                onClick={() => setActiveScreen('community')}
+                className={`px-3 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
+                  activeScreen === 'community'
+                    ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
+                    : 'text-gray-400 hover:text-white'
+                }`}
+              >
+                <Users className="w-3.5 h-3.5" />
+                <span>Community</span>
               </button>
 
               <button
@@ -145,24 +157,12 @@ export default function Hero({ onOpenReviewModal }) {
                 <MessageSquare className="w-3.5 h-3.5" />
                 <span>Chats</span>
               </button>
-
-              <button
-                onClick={() => setActiveScreen('profile')}
-                className={`px-3 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
-                  activeScreen === 'profile'
-                    ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
-                    : 'text-gray-400 hover:text-white'
-                }`}
-              >
-                <User className="w-3.5 h-3.5" />
-                <span>Profile</span>
-              </button>
             </div>
 
             {/* Glowing Backdrop Frame */}
             <div className="relative w-full max-w-[320px] sm:max-w-[340px] aspect-[9/19.5] rounded-[48px] p-3 bg-gradient-to-b from-[#2B2D3D] via-[#10111A] to-[#08080C] shadow-2xl shadow-[#914BF1]/25 border-2 border-white/[0.12] transition-all">
               
-              {/* Phone Inner Bezel & Real Screenshot Screen */}
+              {/* Phone Inner Bezel & Real Clean Screenshot Screen */}
               <div className="relative w-full h-full rounded-[38px] bg-black overflow-hidden flex flex-col justify-between border border-white/10 group">
                 
                 {/* Dynamic Island Notch */}
@@ -171,8 +171,8 @@ export default function Hero({ onOpenReviewModal }) {
                   <div className="w-1.5 h-1.5 rounded-full bg-[#00F5D4] animate-pulse"></div>
                 </div>
 
-                {/* Actual App Screenshot Image */}
-                <div className="relative w-full h-full overflow-hidden bg-black flex items-center justify-center">
+                {/* Actual App Screenshot Image (Cleaned, Zero Status Bar) */}
+                <div className="relative w-full h-full overflow-hidden bg-[#0A0B12] flex items-center justify-center">
                   <img
                     key={activeScreen}
                     src={screens[activeScreen].image}
@@ -207,7 +207,7 @@ export default function Hero({ onOpenReviewModal }) {
                 <Zap className="w-4 h-4" />
               </div>
               <div className="text-left">
-                <p className="text-[10px] font-mono uppercase text-gray-400">Live Telemetry</p>
+                <p className="text-[10px] font-mono uppercase text-gray-400">Authentic UI</p>
                 <p className="text-xs font-bold text-white">Genuine LOCA App Interface</p>
               </div>
             </div>

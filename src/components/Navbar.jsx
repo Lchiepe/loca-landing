@@ -122,10 +122,9 @@ export default function Navbar({ onOpenReviewModal }) {
             <a 
               href="#reviews" 
               onClick={() => setMobileMenuOpen(false)}
-              className="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-[#00F5D4] transition-colors flex items-center justify-between"
+              className="px-3 py-2 rounded-lg hover:bg-white/5 hover:text-[#00F5D4] transition-colors"
             >
-              <span>User Reviews</span>
-              <span className="text-[10px] px-2 py-0.5 rounded bg-[#00F5D4]/15 text-[#00F5D4]">4.9 ★</span>
+              User Feedback & Reviews
             </a>
             <a 
               href="#creator" 
