@@ -1,37 +1,44 @@
 import React, { useState } from 'react';
-import { ArrowRight, Star, ShieldCheck, Zap, Layers, MessageSquare, Compass, User, Sparkles, Users } from 'lucide-react';
+import { ArrowRight, Star, ShieldCheck, Zap, Layers, MessageSquare, Compass, User, Sparkles, Users, Calendar, MapPin } from 'lucide-react';
 
 export default function Hero({ onOpenReviewModal }) {
   const [activeScreen, setActiveScreen] = useState('map');
 
   const screens = {
     map: {
-      title: 'MyMap Radar',
-      tag: 'REAL-TIME PROXIMITY',
-      image: '/assets/screenshots/clean_map_radar.png',
-      caption: 'Live location radar with custom user avatars, search bar, and pinned hangout spots.',
-      pill: 'RADAR ACTIVE'
+      title: 'MyMap 3D Radar',
+      tag: 'SOHO NYC & METROPOLITAN RADAR',
+      image: '/assets/screenshots/clean_mymap_soho_nyc.png',
+      caption: '3D Google Maps dark mode grid in SoHo NYC with Broadway, Mercer Hotel, and live place details.',
+      pill: 'SOHO NYC'
     },
-    events: {
-      title: 'Downtown Events (Toronto)',
-      tag: 'METROPOLITAN PULSE',
-      image: '/assets/screenshots/clean_toronto_events.png',
-      caption: 'Explore curated events by category (Art, Photography, Tech, Sports) across major metropolitan hubs.',
-      pill: 'LIVE EXPLORE'
+    nearby: {
+      title: 'Curated Nearby Spots',
+      tag: 'SWIPEABLE VENUE CAROUSEL',
+      image: '/assets/screenshots/clean_mymap_nearby_nyc.png',
+      caption: 'Discover nearby hotspots (Beyond The Pale, Treinta Treinta) with ratings, category tags, and distance.',
+      pill: 'NEARBY SPOTS'
+    },
+    plan: {
+      title: 'Seamless Plan Creation',
+      tag: 'MAP COORDINATE SYNC',
+      image: '/assets/screenshots/clean_plan_creation_form.png',
+      caption: 'Turn map locations into plans with custom dates, duration, Google Calendar sync, and community tags.',
+      pill: 'EVENT CREATOR'
     },
     community: {
-      title: 'Community & Interests',
-      tag: 'GENERIC CIRCLES',
-      image: '/assets/screenshots/clean_community_members.png',
-      caption: 'Discover nearby accounts (Emily, Thomas, Pierre, Jack) matching your exact interest tags.',
-      pill: 'COMMUNITIES'
+      title: 'Community Circles',
+      tag: 'GENERIC PROFILES & TAGS',
+      image: '/assets/screenshots/clean_generic_accounts.png',
+      caption: 'Connect with community members (Emily Brown, Thomas Lee, Pierre, Jack Roy) by shared passions.',
+      pill: 'MUTUAL CIRCLES'
     },
     chats: {
-      title: 'In-App Messenger',
-      tag: 'DIRECT COORDINATION',
-      image: '/assets/screenshots/clean_chats_inbox.png',
-      caption: 'Direct group messages and location drops without switching between apps.',
-      pill: 'DIRECT SYNC'
+      title: 'Live Chat Sync',
+      tag: 'REAL-TIME COORDINATION',
+      image: '/assets/screenshots/clean_chat_coordination.png',
+      caption: 'Direct messaging with concert tour dates, ticket shares, and spontaneous meetup coordination.',
+      pill: 'DIRECT CHATS'
     }
   };
 
@@ -112,9 +119,9 @@ export default function Hero({ onOpenReviewModal }) {
             <div className="mb-4 flex flex-wrap items-center justify-center gap-1.5 p-1 rounded-xl bg-[#11121C]/90 border border-white/[0.08] backdrop-blur-md shadow-lg z-20">
               <button
                 onClick={() => setActiveScreen('map')}
-                className={`px-3 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
+                className={`px-2.5 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
                   activeScreen === 'map'
-                    ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
+                    ? 'bg-[#00F5D4] text-black font-black shadow-md shadow-[#00F5D4]/40'
                     : 'text-gray-400 hover:text-white'
                 }`}
               >
@@ -123,34 +130,46 @@ export default function Hero({ onOpenReviewModal }) {
               </button>
 
               <button
-                onClick={() => setActiveScreen('events')}
-                className={`px-3 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
-                  activeScreen === 'events'
-                    ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
+                onClick={() => setActiveScreen('nearby')}
+                className={`px-2.5 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
+                  activeScreen === 'nearby'
+                    ? 'bg-[#00F5D4] text-black font-black shadow-md shadow-[#00F5D4]/40'
                     : 'text-gray-400 hover:text-white'
                 }`}
               >
-                <Sparkles className="w-3.5 h-3.5" />
-                <span>Events</span>
+                <MapPin className="w-3.5 h-3.5" />
+                <span>Nearby</span>
+              </button>
+
+              <button
+                onClick={() => setActiveScreen('plan')}
+                className={`px-2.5 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
+                  activeScreen === 'plan'
+                    ? 'bg-[#00F5D4] text-black font-black shadow-md shadow-[#00F5D4]/40'
+                    : 'text-gray-400 hover:text-white'
+                }`}
+              >
+                <Calendar className="w-3.5 h-3.5" />
+                <span>Plans</span>
               </button>
 
               <button
                 onClick={() => setActiveScreen('community')}
-                className={`px-3 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
+                className={`px-2.5 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
                   activeScreen === 'community'
-                    ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
+                    ? 'bg-[#00F5D4] text-black font-black shadow-md shadow-[#00F5D4]/40'
                     : 'text-gray-400 hover:text-white'
                 }`}
               >
                 <Users className="w-3.5 h-3.5" />
-                <span>Community</span>
+                <span>Circles</span>
               </button>
 
               <button
                 onClick={() => setActiveScreen('chats')}
-                className={`px-3 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
+                className={`px-2.5 py-1.5 rounded-lg text-[10px] font-mono uppercase tracking-wider transition-all flex items-center gap-1.5 ${
                   activeScreen === 'chats'
-                    ? 'bg-[#914BF1] text-white font-bold shadow-md shadow-[#914BF1]/40'
+                    ? 'bg-[#00F5D4] text-black font-black shadow-md shadow-[#00F5D4]/40'
                     : 'text-gray-400 hover:text-white'
                 }`}
               >

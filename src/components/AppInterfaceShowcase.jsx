@@ -7,34 +7,46 @@ export default function AppInterfaceShowcase() {
   const screens = [
     {
       id: 'map',
-      title: 'MyMap Radar & Live Grid',
-      category: 'NAVIGATION & PROXIMITY',
-      image: '/assets/screenshots/clean_map_radar.png',
-      description: 'The core MyMap view showing live friend proximity with custom avatars, searched destinations, and real-time pinned hotspots without algorithmic feed noise.',
+      title: 'MyMap 3D Radar & Grid',
+      category: 'NAVIGATION & REAL-WORLD PROXIMITY',
+      image: '/assets/screenshots/clean_mymap_soho_nyc.png',
+      description: 'The core MyMap engine rendering native 3D dark-mode building footprints across SoHo New York and Downtown Toronto. Broadcast live radar, tap any coordinate for instant place details, and see nearby venues with zero feed clutter.',
       highlights: [
-        'Native Google Maps dark mode clustering',
-        'Sub-second location ping synchronization',
-        'Instant pin dropping for spontaneous meetups'
+        'Native Google Maps 3D dark mode rendering',
+        'Direct coordinate search (SoHo Broadway, Downtown Toronto)',
+        'Sub-second location ping & spot action sheet'
       ]
     },
     {
-      id: 'events',
-      title: 'Metropolitan Events & Pulse',
-      category: 'COMMUNITY & DISCOVERY',
-      image: '/assets/screenshots/clean_toronto_events.png',
-      description: 'Curated real-time event radar in major metropolitan hubs like Downtown Toronto and New York. Search and filter across Art, Photography, Tech, and Nightlife with venue locations and times.',
+      id: 'nearby',
+      title: 'Curated Nearby Hotspots',
+      category: 'SWIPEABLE VENUE RADAR',
+      image: '/assets/screenshots/clean_mymap_nearby_nyc.png',
+      description: 'A dedicated carousel exploring the top venues right around your selected pin (e.g. Beyond The Pale, Treinta Treinta). View authentic distances, venue ratings, and category badges without leaving the map.',
       highlights: [
-        'Curated proximity event aggregator',
-        'Multi-category filtering (Art, Photography, Tech, Sports)',
-        'Direct venue addresses and instant calendar add'
+        'Swipeable 8-spot nearby radar carousel',
+        'Precise distance metrics (200m away) and verified tags',
+        'Direct 1-tap route guidance and spot bookmarks'
+      ]
+    },
+    {
+      id: 'planner',
+      title: 'Seamless Plan Creation',
+      category: 'COORDINATE-TO-EVENT ENGINE',
+      image: '/assets/screenshots/clean_plan_creation_form.png',
+      description: 'Turn any spot on the map into a structured hangout in seconds. Select date, time duration, auto-fill address from the map pin, toggle Google Calendar sync, and broadcast to target communities.',
+      highlights: [
+        'Direct map-pin coordinate autofill',
+        'Push to Google Calendar in 1 click',
+        'Targeted community distribution (#art, #music, #photography)'
       ]
     },
     {
       id: 'community',
-      title: 'Community & Account Circles',
-      category: 'MEMBERS & GENERIC PROFILES',
-      image: '/assets/screenshots/clean_community_members.png',
-      description: 'Discover nearby accounts and mutuals (Emily Brown, Thomas Lee, Pierre, Jack Roy) matching your exact community interests and hobbies.',
+      title: 'Generic Circles & Mutuals',
+      category: 'MEMBERS & PASSION TAGS',
+      image: '/assets/screenshots/clean_generic_accounts.png',
+      description: 'Discover nearby accounts and mutuals (Emily Brown, Thomas Lee, Pierre, Jack Roy) matching your exact community interests and hobbies across major metropolitan centers.',
       highlights: [
         'Interest tag matching (#music, #clubs, #science, #gaming)',
         'Direct 1-tap friend requests and messaging',
@@ -42,15 +54,15 @@ export default function AppInterfaceShowcase() {
       ]
     },
     {
-      id: 'friends',
-      title: 'Active Meetups & Friend Feed',
-      category: 'SPONTANEOUS COORDINATION',
-      image: '/assets/screenshots/clean_friends_feed.png',
-      description: 'See which friends are exploring events, add tickets directly, and coordinate where everyone is meeting without chaotic group chat threads.',
+      id: 'chats',
+      title: 'Direct Chat & Plan Sync',
+      category: 'REAL-TIME COORDINATION',
+      image: '/assets/screenshots/clean_chat_coordination.png',
+      description: 'Coordinate hangouts smoothly with in-app chat threads. Share concert tickets, confirm meetup times at Dupont St, and keep group plans synced in one place.',
       highlights: [
-        'Instant friend activity presence',
-        '1-tap event ticket and planner integration',
-        'Direct coordinate sharing with loved ones'
+        'Concert ticket and event preview card embedding',
+        'Real-time messaging with friends and community circles',
+        'Direct link to your shared daily planner'
       ]
     }
   ];

@@ -5,33 +5,33 @@ export default function FeaturesSection() {
   const features = [
     {
       sys: '01',
-      title: 'Interactive MyMap & Radar',
+      title: 'Interactive MyMap & 3D Radar',
       tag: 'REAL-TIME PROXIMITY',
-      description: 'Connect directly with the heartbeat of your city. Powered by Google Maps engine, MyMap allows you to broadcast your live radar, explore active hotspots, and meet friends naturally without awkward "where are you?" texts.',
-      screenshot: '/assets/screenshots/clean_map_radar.png',
+      description: 'Connect directly with the heartbeat of your city. Powered by native Google Maps 3D engine, MyMap allows you to broadcast your live radar, explore active hotspots in SoHo NYC and Downtown Toronto, and drop pins spontaneously without awkward "where are you?" texts.',
+      screenshot: '/assets/screenshots/clean_mymap_soho_nyc.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
       stats: 'Sub-second Radar Updates',
-      caption: 'MyMap Dark Mode Radar'
+      caption: 'MyMap 3D Radar (SoHo NYC)'
     },
     {
       sys: '02',
-      title: 'Community Interest Circles',
-      tag: 'GENERIC ACCOUNTS & MUTUALS',
-      description: 'Find friends and community members (Emily, Thomas, Pierre, Jack) who share your exact hobbies and passion tags (#music, #clubs, #science, #gaming). Instant 1-tap messaging and coordinate sharing.',
-      screenshot: '/assets/screenshots/clean_community_members.png',
+      title: 'Seamless Plan Creation & Sync',
+      tag: 'COORDINATE TO EVENT',
+      description: 'Turn any pinned map location into an event in seconds. Schedule exact times, customize duration, push directly to Google Calendar, and broadcast to targeted interest tags (#art, #photography, #music, #clubs).',
+      screenshot: '/assets/screenshots/clean_plan_creation_form.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
-      stats: 'Interest-Driven Connection',
-      caption: 'Community & Interest Tag Discovery'
+      stats: '1-Tap Google Calendar Sync',
+      caption: 'Event Creation from Map Pin'
     },
     {
       sys: '03',
-      title: 'Curated Metropolitan Pulse',
-      tag: 'METROPOLITAN HUBS',
-      description: 'Discover popular local events categorized by Art, Photography, Sports, Gaming, and Nightlife in major centers like Downtown Toronto and New York. Know what is happening before stepping out the door.',
-      screenshot: '/assets/screenshots/clean_toronto_events.png',
+      title: 'Community Circles & Live Chat',
+      tag: 'GENERIC ACCOUNTS & MUTUALS',
+      description: 'Discover nearby accounts (Emily Brown, Thomas Lee, Pierre, Jack Roy) matching your exact passions. Share concert tickets, confirm meetup coordinates at Dupont St, and coordinate real plans with zero feed clutter.',
+      screenshot: '/assets/screenshots/clean_chat_coordination.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
-      stats: 'Zero Algorithmic Rage-Bait',
-      caption: 'Downtown Event Aggregator'
+      stats: 'Zero Algorithmic Manipulation',
+      caption: 'Chat Coordination with Emily'
     }
   ];
 
