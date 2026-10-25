@@ -76,15 +76,21 @@ export default function FeaturesSection() {
                   </span>
                 </div>
 
-                {/* Real App Screenshot Preview Frame (Zero status bar clutter) */}
-                <div className="relative h-60 w-full rounded-2xl bg-[#090A12] border border-white/10 overflow-hidden mb-6 group-hover:border-[#00F5D4]/40 transition-colors shadow-inner">
-                  <img
-                    src={item.screenshot}
-                    alt={item.title}
-                    className="w-full h-full object-cover object-top filter brightness-95 group-hover:brightness-100 transition-all duration-300 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-3">
-                    <span className="text-[10px] font-mono text-[#00F5D4] bg-black/60 px-2 py-0.5 rounded backdrop-blur-sm border border-white/10">
+                {/* Real App Screenshot Preview Frame (Zero status bar clutter, 100% visible interface) */}
+                <div className="relative h-72 sm:h-80 w-full rounded-2xl bg-gradient-to-b from-[#11121C] to-[#08080E] border border-white/10 overflow-hidden mb-6 group-hover:border-[#00F5D4]/40 transition-all shadow-inner flex items-center justify-center p-3.5">
+                  {/* Mini Device Viewport */}
+                  <div className="relative h-full aspect-[1080/2128] rounded-[22px] bg-black overflow-hidden border border-white/[0.15] shadow-2xl group-hover:scale-[1.03] transition-transform duration-300">
+                    <img
+                      src={item.screenshot}
+                      alt={item.title}
+                      className="w-full h-full object-contain filter brightness-95 group-hover:brightness-100 transition-all duration-300"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/[0.02] to-white/[0.06] pointer-events-none"></div>
+                  </div>
+
+                  {/* Caption badge */}
+                  <div className="absolute bottom-2.5 left-1/2 -translate-x-1/2 z-10 pointer-events-none">
+                    <span className="text-[10px] font-mono text-[#00F5D4] bg-[#0E0F18]/95 px-3 py-1 rounded-full backdrop-blur-md border border-[#00F5D4]/30 shadow-lg whitespace-nowrap">
                       {item.caption}
                     </span>
                   </div>

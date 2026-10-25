@@ -145,26 +145,24 @@ export default function AppInterfaceShowcase() {
 
           {/* Device Frame with Clean Real Screenshot */}
           <div className="lg:col-span-6 flex justify-center items-center order-1 lg:order-2">
-            <div className="relative w-full max-w-[320px] sm:max-w-[340px] aspect-[9/19.5] rounded-[48px] p-3.5 bg-gradient-to-b from-[#2C2E3E] via-[#12131E] to-[#08080C] shadow-2xl shadow-[#00F5D4]/15 border-2 border-white/[0.12] transition-all">
+            <div className="relative w-full max-w-[320px] sm:max-w-[340px] rounded-[46px] p-3 pt-3.5 pb-3 bg-gradient-to-b from-[#2C2E3E] via-[#12131E] to-[#08080C] shadow-2xl shadow-[#00F5D4]/15 border-2 border-white/[0.12] transition-all">
               
-              <div className="relative w-full h-full rounded-[38px] bg-black overflow-hidden border border-white/10 shadow-inner group">
-                
-                {/* Dynamic Island */}
-                <div className="absolute top-2.5 left-1/2 -translate-x-1/2 w-24 h-4 bg-black rounded-full z-30 flex items-center justify-between px-2 border border-white/10">
-                  <div className="w-1.5 h-1.5 rounded-full bg-[#1A1B28]"></div>
-                  <div className="w-1.5 h-1.5 rounded-full bg-[#00F5D4] animate-pulse"></div>
-                </div>
+              {/* Speaker slit in top bezel (outside screen) */}
+              <div className="w-12 h-1 bg-white/20 rounded-full mx-auto mb-2.5"></div>
 
-                {/* Screenshot (Zero status bar clutter) */}
+              {/* Phone Inner Screen (Exact 1080/2128 aspect ratio, zero side or vertical cropping) */}
+              <div className="relative w-full aspect-[1080/2128] rounded-[34px] bg-black overflow-hidden border border-white/10 shadow-inner group">
+                
+                {/* Screenshot (Zero status bar clutter, 100% visible interface) */}
                 <img
                   key={screens[selectedIdx].id}
                   src={screens[selectedIdx].image}
                   alt={screens[selectedIdx].title}
-                  className="w-full h-full object-cover object-top animate-in fade-in duration-300"
+                  className="w-full h-full object-contain animate-in fade-in duration-300"
                 />
 
                 {/* Glass reflection */}
-                <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/[0.03] to-white/[0.08] pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/[0.02] to-white/[0.06] pointer-events-none"></div>
               </div>
 
             </div>

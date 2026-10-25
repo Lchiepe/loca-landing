@@ -179,49 +179,45 @@ export default function Hero({ onOpenReviewModal }) {
             </div>
 
             {/* Glowing Backdrop Frame */}
-            <div className="relative w-full max-w-[320px] sm:max-w-[340px] aspect-[9/19.5] rounded-[48px] p-3 bg-gradient-to-b from-[#2B2D3D] via-[#10111A] to-[#08080C] shadow-2xl shadow-[#914BF1]/25 border-2 border-white/[0.12] transition-all">
+            <div className="relative w-full max-w-[320px] sm:max-w-[340px] rounded-[46px] p-3 pt-3.5 pb-3 bg-gradient-to-b from-[#2B2D3D] via-[#10111A] to-[#08080C] shadow-2xl shadow-[#914BF1]/25 border-2 border-white/[0.12] transition-all">
               
-              {/* Phone Inner Bezel & Real Clean Screenshot Screen */}
-              <div className="relative w-full h-full rounded-[38px] bg-black overflow-hidden flex flex-col justify-between border border-white/10 group">
+              {/* Speaker slit in top bezel (outside screen) */}
+              <div className="w-12 h-1 bg-white/20 rounded-full mx-auto mb-2.5"></div>
+
+              {/* Phone Inner Screen (Exact 1080/2128 aspect ratio, zero side or vertical cropping) */}
+              <div className="relative w-full aspect-[1080/2128] rounded-[34px] bg-black overflow-hidden border border-white/10 group shadow-inner">
                 
-                {/* Dynamic Island Notch */}
-                <div className="absolute top-2.5 left-1/2 -translate-x-1/2 w-24 h-4 bg-black rounded-full z-40 flex items-center justify-between px-2 border border-white/10">
-                  <div className="w-1.5 h-1.5 rounded-full bg-[#1A1B28]"></div>
-                  <div className="w-1.5 h-1.5 rounded-full bg-[#00F5D4] animate-pulse"></div>
-                </div>
-
-                {/* Actual App Screenshot Image (Cleaned, Zero Status Bar) */}
-                <div className="relative w-full h-full overflow-hidden bg-[#0A0B12] flex items-center justify-center">
-                  <img
-                    key={activeScreen}
-                    src={screens[activeScreen].image}
-                    alt={screens[activeScreen].title}
-                    className="w-full h-full object-cover object-top animate-in fade-in zoom-in-95 duration-300"
-                    onError={(e) => {
-                      e.target.onerror = null;
-                      e.target.src = '/assets/images/logo.png';
-                    }}
-                  />
-                  {/* Subtle glass reflection overlay */}
-                  <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/[0.03] to-white/[0.08] pointer-events-none"></div>
-                </div>
-
-                {/* In-Screen Floating Telemetry Pill */}
-                <div className="absolute bottom-3 left-3 right-3 z-30 bg-[#0E0F18]/90 backdrop-blur-md px-3 py-2 rounded-xl border border-white/10 flex items-center justify-between shadow-lg">
-                  <div className="text-left">
-                    <p className="text-[10px] font-bold text-white uppercase font-mono">{screens[activeScreen].title}</p>
-                    <p className="text-[8px] text-gray-400 font-mono truncate max-w-[170px]">{screens[activeScreen].tag}</p>
-                  </div>
-                  <span className="text-[9px] font-mono px-1.5 py-0.5 rounded bg-[#00F5D4]/15 text-[#00F5D4] border border-[#00F5D4]/30">
-                    {screens[activeScreen].pill}
-                  </span>
-                </div>
+                {/* Actual App Screenshot Image (Cleaned, Zero Status Bar, Unobstructed Search Bar & Bottom Nav) */}
+                <img
+                  key={activeScreen}
+                  src={screens[activeScreen].image}
+                  alt={screens[activeScreen].title}
+                  className="w-full h-full object-contain animate-in fade-in zoom-in-95 duration-300"
+                  onError={(e) => {
+                    e.target.onerror = null;
+                    e.target.src = '/assets/images/logo.png';
+                  }}
+                />
+                
+                {/* Subtle glass reflection overlay */}
+                <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/[0.02] to-white/[0.06] pointer-events-none"></div>
 
               </div>
             </div>
 
-            {/* Floating Sleek Badge */}
-            <div className="hidden sm:flex absolute -bottom-5 -left-8 bg-[#10111B]/95 backdrop-blur-xl p-3.5 rounded-2xl border border-white/[0.08] shadow-2xl items-center gap-3 animate-float">
+            {/* Telemetry metadata pill relocated beneath the phone mockup to keep bottom nav 100% visible */}
+            <div className="mt-3.5 w-full max-w-[320px] sm:max-w-[340px] bg-[#10111B]/95 backdrop-blur-xl px-4 py-2.5 rounded-2xl border border-white/10 flex items-center justify-between shadow-xl z-20">
+              <div className="text-left">
+                <p className="text-[11px] font-bold text-white uppercase font-mono tracking-wider">{screens[activeScreen].title}</p>
+                <p className="text-[9px] text-gray-400 font-mono truncate max-w-[190px]">{screens[activeScreen].tag}</p>
+              </div>
+              <span className="text-[9px] font-mono font-bold px-2 py-0.5 rounded bg-[#00F5D4]/15 text-[#00F5D4] border border-[#00F5D4]/30">
+                {screens[activeScreen].pill}
+              </span>
+            </div>
+
+            {/* Floating Sleek Badge - Positioned to the side without overlapping telemetry pill */}
+            <div className="hidden xl:flex absolute top-1/3 -left-14 bg-[#10111B]/95 backdrop-blur-xl p-3.5 rounded-2xl border border-white/[0.08] shadow-2xl items-center gap-3 animate-float z-30">
               <div className="w-9 h-9 rounded-xl bg-[#00F5D4]/10 border border-[#00F5D4]/30 flex items-center justify-center text-[#00F5D4]">
                 <Zap className="w-4 h-4" />
               </div>
