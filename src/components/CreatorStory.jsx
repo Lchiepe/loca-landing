@@ -95,24 +95,24 @@ export default function CreatorStory() {
               </div>
 
               <h2 className="font-display font-black text-3xl sm:text-4xl lg:text-5xl uppercase tracking-tight text-white leading-tight">
-                "WE ARE MORE CONNECTED ONLINE THAN EVER, <span className="text-teal-gradient">YET REAL-WORLD CONNECTION IS FADING."</span>
+                "SOFTWARE SHOULDN'T TAKE AWAY FROM HUMAN INTERACTION — <span className="text-teal-gradient">IT SHOULD MAKE IT STRONGER."</span>
               </h2>
 
               <div className="space-y-4 text-gray-300 text-sm sm:text-base leading-relaxed font-normal">
                 <p>
-                  Hi, I'm <strong className="text-white">Lore Chiepe</strong>. I am a Computer Science (Software Design) student at Queen’s University, originally from Botswana, studying on a full academic scholarship.
+                  When I first came to Canada in 2022 to pursue my goals of becoming a technical innovator, I arrived completely on my own—not knowing anybody, not knowing the experiences around me, and not knowing where to find my communities. Starting from scratch in a new place was jarring, and it felt like a huge task ahead.
                 </p>
                 <p>
-                  I noticed that modern social apps have become engagement traps—keeping us scrolling through synthetic algorithms instead of encouraging us to experience our surroundings. Whether it’s discovering spontaneous gatherings, meeting friends nearby, or finding local hangouts, real-time physical experiences were missing.
+                  Eventually, I found a community—and through it, I realized how much joy and difference it makes simply having people and experiences near you. That connection changed my entire Canadian experience.
                 </p>
                 <p>
-                  I created <strong className="text-white font-semibold">LOCA App</strong> as an indie solo project to bridge the gap between digital interaction and real-world connection. Integrating Flutter, location services, real-time sync, and interactive map clusters has been a deep engineering challenge—and seeing users meet up in real life is what drives this dream forward.
+                  That's why I built <strong className="text-white font-semibold">LOCA App</strong>. LOCA exists to give everyone the ability to seamlessly find the communities, events, and people around them—making human interaction purposeful, genuine, and effortless.
                 </p>
               </div>
 
               <div className="pt-4 border-t border-white/[0.08] flex flex-wrap items-center gap-6 text-xs font-mono text-gray-400">
-                <span>STACK: FLUTTER • DART • GOOGLE MAPS API • FIREBASE</span>
-                <span className="text-[#00F5D4]">● INDEPENDENT OPEN DEVELOPMENT</span>
+                <span>BUILT BY LORE CHIEPE</span>
+                <span className="text-[#00F5D4]">● MADE FOR REAL-WORLD CONNECTION</span>
               </div>
 
             </div>
