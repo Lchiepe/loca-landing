@@ -27,7 +27,7 @@ export default function ReviewModal({ isOpen, onClose, onAddReview }) {
       comment: comment.trim(),
       date: 'Just now',
       verified: true,
-      avatar: '/assets/images/avatar-1.png'
+      avatar: 'assets/images/avatar-1.png'
     };
 
     setTimeout(() => {

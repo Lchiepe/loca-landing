@@ -8,7 +8,7 @@ export default function FeaturesSection() {
       title: 'Interactive MyMap & 3D Radar',
       tag: 'REAL-TIME PROXIMITY',
       description: 'Connect directly with the heartbeat of your city. Powered by native Google Maps 3D engine, MyMap allows you to broadcast your live radar, explore active hotspots in SoHo NYC and Downtown Toronto, and drop pins spontaneously without awkward "where are you?" texts.',
-      screenshot: '/assets/screenshots/clean_mymap_soho_nyc.png',
+      screenshot: 'assets/screenshots/clean_mymap_soho_nyc.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
       stats: 'Sub-second Radar Updates',
       caption: 'MyMap 3D Radar (SoHo NYC)'
@@ -18,7 +18,7 @@ export default function FeaturesSection() {
       title: 'Seamless Plan Creation & Sync',
       tag: 'COORDINATE TO EVENT',
       description: 'Turn any pinned map location into an event in seconds. Schedule exact times, customize duration, push directly to Google Calendar, and broadcast to targeted interest tags (#art, #photography, #music, #clubs).',
-      screenshot: '/assets/screenshots/clean_plan_creation_form.png',
+      screenshot: 'assets/screenshots/clean_plan_creation_form.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
       stats: '1-Tap Google Calendar Sync',
       caption: 'Event Creation from Map Pin'
@@ -28,7 +28,7 @@ export default function FeaturesSection() {
       title: 'Community Circles & Live Chat',
       tag: 'GENERIC ACCOUNTS & MUTUALS',
       description: 'Discover nearby accounts (Emily Brown, Thomas Lee, Pierre, Jack Roy) matching your exact passions. Share concert tickets, confirm meetup coordinates at Dupont St, and coordinate real plans with zero feed clutter.',
-      screenshot: '/assets/screenshots/clean_chat_coordination.png',
+      screenshot: 'assets/screenshots/clean_chat_coordination.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
       stats: 'Zero Algorithmic Manipulation',
       caption: 'Chat Coordination with Emily'

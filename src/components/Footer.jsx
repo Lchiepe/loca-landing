@@ -18,10 +18,10 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <div className="w-8 h-8 rounded-lg bg-[#914BF1] p-1 flex items-center justify-center">
                 <img 
-                  src="/assets/Logo/Loca1.png" 
+                  src="assets/Logo/Loca1.png" 
                   alt="LOCA App Logo" 
                   className="w-full h-full object-contain"
-                  onError={(e) => { e.target.src = '/assets/images/logo.png'; }}
+                  onError={(e) => { e.target.src = 'assets/images/logo.png'; }}
                 />
               </div>
               <span className="font-display font-black text-xl text-white tracking-tight">LOCA <span className="font-medium text-base text-white/80">App</span></span>

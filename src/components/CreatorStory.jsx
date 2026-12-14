@@ -24,12 +24,12 @@ export default function CreatorStory() {
                 <div className="w-56 h-56 sm:w-64 sm:h-64 rounded-3xl bg-gradient-to-br from-[#914BF1] to-[#12072B] p-1 shadow-2xl shadow-[#914BF1]/20">
                   <div className="w-full h-full rounded-[22px] bg-[#0E0F18] overflow-hidden flex flex-col items-center justify-center relative">
                     <img 
-                      src="/assets/Logo/Loca4.png" 
+                      src="assets/Logo/Loca4.png" 
                       alt="Lore Chiepe — Founder & Developer" 
                       className="w-full h-full object-cover"
                       onError={(e) => {
                         e.target.onerror = null;
-                        e.target.src = '/assets/Logo/Loca1.png';
+                        e.target.src = 'assets/Logo/Loca1.png';
                       }}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent flex items-end p-4">

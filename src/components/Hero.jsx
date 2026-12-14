@@ -8,35 +8,35 @@ export default function Hero({ onOpenReviewModal }) {
     map: {
       title: 'MyMap 3D Radar',
       tag: 'SOHO NYC & METROPOLITAN RADAR',
-      image: '/assets/screenshots/clean_mymap_soho_nyc.png',
+      image: 'assets/screenshots/clean_mymap_soho_nyc.png',
       caption: '3D Google Maps dark mode grid in SoHo NYC with Broadway, Mercer Hotel, and live place details.',
       pill: 'SOHO NYC'
     },
     nearby: {
       title: 'Curated Nearby Spots',
       tag: 'SWIPEABLE VENUE CAROUSEL',
-      image: '/assets/screenshots/clean_mymap_nearby_nyc.png',
+      image: 'assets/screenshots/clean_mymap_nearby_nyc.png',
       caption: 'Discover nearby hotspots (Beyond The Pale, Treinta Treinta) with ratings, category tags, and distance.',
       pill: 'NEARBY SPOTS'
     },
     plan: {
       title: 'Seamless Plan Creation',
       tag: 'MAP COORDINATE SYNC',
-      image: '/assets/screenshots/clean_plan_creation_form.png',
+      image: 'assets/screenshots/clean_plan_creation_form.png',
       caption: 'Turn map locations into plans with custom dates, duration, Google Calendar sync, and community tags.',
       pill: 'EVENT CREATOR'
     },
     community: {
       title: 'Community Circles',
       tag: 'GENERIC PROFILES & TAGS',
-      image: '/assets/screenshots/clean_generic_accounts.png',
+      image: 'assets/screenshots/clean_generic_accounts.png',
       caption: 'Connect with community members (Emily Brown, Thomas Lee, Pierre, Jack Roy) by shared passions.',
       pill: 'MUTUAL CIRCLES'
     },
     chats: {
       title: 'Live Chat Sync',
       tag: 'REAL-TIME COORDINATION',
-      image: '/assets/screenshots/clean_chat_coordination.png',
+      image: 'assets/screenshots/clean_chat_coordination.png',
       caption: 'Direct messaging with concert tour dates, ticket shares, and spontaneous meetup coordination.',
       pill: 'DIRECT CHATS'
     }
@@ -195,7 +195,7 @@ export default function Hero({ onOpenReviewModal }) {
                   className="w-full h-full object-contain animate-in fade-in zoom-in-95 duration-300"
                   onError={(e) => {
                     e.target.onerror = null;
-                    e.target.src = '/assets/images/logo.png';
+                    e.target.src = 'assets/images/logo.png';
                   }}
                 />
                 

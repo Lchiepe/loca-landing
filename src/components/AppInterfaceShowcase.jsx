@@ -9,7 +9,7 @@ export default function AppInterfaceShowcase() {
       id: 'map',
       title: 'MyMap 3D Radar & Grid',
       category: 'NAVIGATION & REAL-WORLD PROXIMITY',
-      image: '/assets/screenshots/clean_mymap_soho_nyc.png',
+      image: 'assets/screenshots/clean_mymap_soho_nyc.png',
       description: 'The core MyMap engine rendering native 3D dark-mode building footprints across SoHo New York and Downtown Toronto. Broadcast live radar, tap any coordinate for instant place details, and see nearby venues with zero feed clutter.',
       highlights: [
         'Native Google Maps 3D dark mode rendering',
@@ -21,7 +21,7 @@ export default function AppInterfaceShowcase() {
       id: 'nearby',
       title: 'Curated Nearby Hotspots',
       category: 'SWIPEABLE VENUE RADAR',
-      image: '/assets/screenshots/clean_mymap_nearby_nyc.png',
+      image: 'assets/screenshots/clean_mymap_nearby_nyc.png',
       description: 'A dedicated carousel exploring the top venues right around your selected pin (e.g. Beyond The Pale, Treinta Treinta). View authentic distances, venue ratings, and category badges without leaving the map.',
       highlights: [
         'Swipeable 8-spot nearby radar carousel',
@@ -33,7 +33,7 @@ export default function AppInterfaceShowcase() {
       id: 'planner',
       title: 'Seamless Plan Creation',
       category: 'COORDINATE-TO-EVENT ENGINE',
-      image: '/assets/screenshots/clean_plan_creation_form.png',
+      image: 'assets/screenshots/clean_plan_creation_form.png',
       description: 'Turn any spot on the map into a structured hangout in seconds. Select date, time duration, auto-fill address from the map pin, toggle Google Calendar sync, and broadcast to target communities.',
       highlights: [
         'Direct map-pin coordinate autofill',
@@ -45,7 +45,7 @@ export default function AppInterfaceShowcase() {
       id: 'community',
       title: 'Generic Circles & Mutuals',
       category: 'MEMBERS & PASSION TAGS',
-      image: '/assets/screenshots/clean_generic_accounts.png',
+      image: 'assets/screenshots/clean_generic_accounts.png',
       description: 'Discover nearby accounts and mutuals (Emily Brown, Thomas Lee, Pierre, Jack Roy) matching your exact community interests and hobbies across major metropolitan centers.',
       highlights: [
         'Interest tag matching (#music, #clubs, #science, #gaming)',
@@ -57,7 +57,7 @@ export default function AppInterfaceShowcase() {
       id: 'chats',
       title: 'Direct Chat & Plan Sync',
       category: 'REAL-TIME COORDINATION',
-      image: '/assets/screenshots/clean_chat_coordination.png',
+      image: 'assets/screenshots/clean_chat_coordination.png',
       description: 'Coordinate hangouts smoothly with in-app chat threads. Share concert tickets, confirm meetup times at Dupont St, and keep group plans synced in one place.',
       highlights: [
         'Concert ticket and event preview card embedding',

@@ -26,12 +26,12 @@ export default function Navbar({ onOpenReviewModal }) {
           <a href="#" className="flex items-center gap-3 group focus:outline-none" aria-label="LOCA App Home">
             <div className="relative w-9 h-9 rounded-xl bg-gradient-to-br from-[#914BF1] to-[#12072B] p-0.5 shadow-md shadow-[#914BF1]/30 transition-transform group-hover:scale-105">
               <img 
-                src="/assets/Logo/Loca1.png" 
+                src="assets/Logo/Loca1.png" 
                 alt="LOCA App Logo" 
                 className="w-full h-full object-contain rounded-[10px]"
                 onError={(e) => {
                   e.target.onerror = null;
-                  e.target.src = '/assets/images/logo.png';
+                  e.target.src = 'assets/images/logo.png';
                 }}
               />
             </div>
