@@ -41,16 +41,16 @@ export default function WaitlistSection() {
           {/* Top Banner */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00F5D4]/10 border border-[#00F5D4]/30 text-[#00F5D4] text-xs font-mono uppercase mb-6">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>JOIN THE UPCOMING RELEASE ROSTER</span>
+            <span>PILOT LIVE NOW</span>
           </div>
 
           <h2 className="font-display font-black text-4xl sm:text-5xl lg:text-6xl uppercase tracking-tight text-white max-w-2xl mx-auto leading-tight">
-            BE FIRST TO ACCESS <br />
-            <span className="text-teal-gradient">THE LIVE NETWORK.</span>
+            DOWNLOAD THE APP <br />
+            <span className="text-teal-gradient">&amp; JUMP IN.</span>
           </h2>
 
           <p className="mt-4 text-gray-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
-            Reserve your handle and receive early test builds directly to TestFlight and Android before the global public launch.
+            Get the pilot build on iOS or Android, explore what's happening around you, and start sharing plans with friends.
           </p>
 
           {/* Form or Success State */}

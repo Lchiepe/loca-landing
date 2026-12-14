@@ -57,29 +57,29 @@ export default function Footer() {
           <div className="space-y-3 font-mono">
             <p className="text-xs uppercase font-bold text-white tracking-wider">Navigation</p>
             <ul className="space-y-2 text-xs">
-              <li><a href="#showcase" className="hover:text-[#00F5D4] transition-colors">App Interface</a></li>
-              <li><a href="#features" className="hover:text-[#00F5D4] transition-colors">Core Systems</a></li>
-              <li><a href="#reviews" className="hover:text-[#00F5D4] transition-colors">User Testimonials</a></li>
-              <li><a href="#creator" className="hover:text-[#00F5D4] transition-colors">Founder Story</a></li>
-              <li><a href="#waitlist" className="hover:text-[#00F5D4] transition-colors">Early Access</a></li>
+              <li><a href="#showcase" className="hover:text-[#00F5D4] transition-colors">Explore the App</a></li>
+              <li><a href="#features" className="hover:text-[#00F5D4] transition-colors">Features</a></li>
+              <li><a href="#reviews" className="hover:text-[#00F5D4] transition-colors">Reviews</a></li>
+              <li><a href="#creator" className="hover:text-[#00F5D4] transition-colors">About Lore</a></li>
+              <li><a href="#waitlist" className="hover:text-[#00F5D4] transition-colors">Download the App</a></li>
             </ul>
           </div>
 
           {/* Col 3: Status & Telemetry */}
           <div className="space-y-3 font-mono">
-            <p className="text-xs uppercase font-bold text-white tracking-wider">Telemetry</p>
+            <p className="text-xs uppercase font-bold text-white tracking-wider">App Status</p>
             <div className="p-3.5 rounded-xl bg-[#0B0C14] border border-white/[0.06] space-y-2 text-[11px]">
               <div className="flex items-center justify-between">
-                <span>RADAR ENGINE:</span>
-                <span className="text-[#00F5D4]">NOMINAL</span>
+                <span>PILOT:</span>
+                <span className="text-[#00F5D4]">LIVE NOW</span>
               </div>
               <div className="flex items-center justify-between">
-                <span>PROXIMITY GRID:</span>
-                <span className="text-[#00F5D4]">ACTIVE</span>
+                <span>PLATFORMS:</span>
+                <span className="text-[#00F5D4]">iOS &amp; ANDROID</span>
               </div>
               <div className="flex items-center justify-between">
-                <span>BUILD:</span>
-                <span className="text-gray-400">v1.2.0-PROD</span>
+                <span>ACCESS:</span>
+                <span className="text-gray-400">FREE</span>
               </div>
             </div>
           </div>

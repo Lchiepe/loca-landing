@@ -7,35 +7,35 @@ export default function Hero({ onOpenReviewModal }) {
   const screens = {
     map: {
       title: 'MyMap 3D Radar',
-      tag: 'SOHO NYC & METROPOLITAN RADAR',
+      tag: '3D INTERACTIVE MAP',
       image: 'assets/screenshots/clean_mymap_soho_nyc.png',
-      caption: '3D Google Maps dark mode grid in SoHo NYC with Broadway, Mercer Hotel, and live place details.',
-      pill: 'SOHO NYC'
+      caption: 'Explore your city in 3D, tap any spot, and see what is happening nearby.',
+      pill: '3D MYMAP'
     },
     nearby: {
-      title: 'Curated Nearby Spots',
-      tag: 'SWIPEABLE VENUE CAROUSEL',
+      title: 'Discover New Places',
+      tag: 'CURATED SPOTS NEARBY',
       image: 'assets/screenshots/clean_mymap_nearby_nyc.png',
-      caption: 'Discover nearby hotspots (Beyond The Pale, Treinta Treinta) with ratings, category tags, and distance.',
+      caption: 'Find cool cafes, bars, and hangouts right around you with ratings and distance.',
       pill: 'NEARBY SPOTS'
     },
     plan: {
-      title: 'Seamless Plan Creation',
-      tag: 'MAP COORDINATE SYNC',
+      title: 'Create Any Event',
+      tag: 'SHARE IN ONE TAP',
       image: 'assets/screenshots/clean_plan_creation_form.png',
-      caption: 'Turn map locations into plans with custom dates, duration, Google Calendar sync, and community tags.',
-      pill: 'EVENT CREATOR'
+      caption: 'Turn any spot on the map into an event, sync your calendar, and invite friends.',
+      pill: 'EVENTS'
     },
     community: {
-      title: 'Community Circles',
-      tag: 'GENERIC PROFILES & TAGS',
+      title: 'Find Your People',
+      tag: 'COMMUNITIES & INTERESTS',
       image: 'assets/screenshots/clean_generic_accounts.png',
-      caption: 'Connect with community members (Emily Brown, Thomas Lee, Pierre, Jack Roy) by shared passions.',
-      pill: 'MUTUAL CIRCLES'
+      caption: 'Meet new people and join local communities that share your exact interests.',
+      pill: 'COMMUNITIES'
     },
     chats: {
-      title: 'Live Chat Sync',
-      tag: 'REAL-TIME COORDINATION',
+      title: 'Chat & Coordinate',
+      tag: 'PLANS WITH FRIENDS',
       image: 'assets/screenshots/clean_chat_coordination.png',
       caption: 'Direct messaging with concert tour dates, ticket shares, and spontaneous meetup coordination.',
       pill: 'DIRECT CHATS'
@@ -59,7 +59,7 @@ export default function Hero({ onOpenReviewModal }) {
             <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#11121C] border border-white/[0.08] w-fit shadow-sm">
               <span className="w-2 h-2 rounded-full bg-[#00F5D4] animate-pulse"></span>
               <span className="text-[11px] font-mono tracking-widest uppercase text-gray-300">
-                PROXIMITY ENGINE // LIVE RADAR ACTIVE
+                PILOT LIVE • YOUR CITY IN 3D
               </span>
             </div>
 
@@ -72,7 +72,7 @@ export default function Hero({ onOpenReviewModal }) {
 
             {/* Subtitle */}
             <p className="text-base sm:text-lg text-gray-300 max-w-xl font-normal leading-relaxed">
-              Step outside the algorithm. <strong className="text-white font-semibold">LOCA App</strong> connects you to real people, live events, and spontaneous plans pinned directly onto the map of your city.
+              See what's happening around you right now. <strong className="text-white font-semibold">LOCA App</strong> lets you explore a live 3D map of your city, create and discover events of any kind, chat with friends, and find communities that match your vibe.
             </p>
 
             {/* CTAs */}
@@ -81,7 +81,7 @@ export default function Hero({ onOpenReviewModal }) {
                 href="#waitlist"
                 className="px-8 py-4 rounded-xl bg-gradient-to-r from-[#914BF1] to-[#7928CA] hover:from-[#8233E8] hover:to-[#6B21A8] text-white font-bold text-xs uppercase tracking-widest shadow-xl shadow-[#914BF1]/30 hover:shadow-[#914BF1]/50 transition-all flex items-center justify-center gap-3 group border border-white/10"
               >
-                <span>Request Early Access</span>
+                <span>Download the App</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform text-[#00F5D4]" />
               </a>
 
@@ -90,23 +90,23 @@ export default function Hero({ onOpenReviewModal }) {
                 className="px-6 py-4 rounded-xl bg-[#11121D] hover:bg-[#161725] border border-white/[0.08] hover:border-[#00F5D4]/40 text-gray-200 font-mono text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2.5"
               >
                 <Star className="w-4 h-4 text-[#00F5D4] fill-[#00F5D4]" />
-                <span>Submit Feedback</span>
+                <span>Leave a Review</span>
               </button>
             </div>
 
-            {/* Telemetry Metric Bar */}
+            {/* Highlights Bar */}
             <div className="pt-6 border-t border-white/[0.08] grid grid-cols-3 gap-6 max-w-lg">
               <div>
-                <p className="font-display font-extrabold text-2xl text-white">0%</p>
-                <p className="text-[10px] text-gray-400 uppercase font-mono tracking-wider mt-0.5">Algorithmic Feed</p>
+                <p className="font-display font-extrabold text-2xl text-white">3D MyMap</p>
+                <p className="text-[10px] text-gray-400 uppercase font-mono tracking-wider mt-0.5">Explore in Real Time</p>
               </div>
               <div>
-                <p className="font-display font-extrabold text-2xl text-[#00F5D4]">Sub-100ms</p>
-                <p className="text-[10px] text-gray-400 uppercase font-mono tracking-wider mt-0.5">Radar Latency</p>
+                <p className="font-display font-extrabold text-2xl text-[#00F5D4]">Any Event</p>
+                <p className="text-[10px] text-gray-400 uppercase font-mono tracking-wider mt-0.5">Create &amp; Discover</p>
               </div>
               <div>
-                <p className="font-display font-extrabold text-2xl text-white">Live Grid</p>
-                <p className="text-[10px] text-gray-400 uppercase font-mono tracking-wider mt-0.5">Physical Proximity</p>
+                <p className="font-display font-extrabold text-2xl text-white">1-Tap Share</p>
+                <p className="text-[10px] text-gray-400 uppercase font-mono tracking-wider mt-0.5">Chats &amp; Communities</p>
               </div>
             </div>
 

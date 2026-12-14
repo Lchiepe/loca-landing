@@ -39,7 +39,7 @@ export default function Navbar({ onOpenReviewModal }) {
               <span className="font-display font-black text-xl tracking-tight text-white flex items-center gap-1.5">
                 LOCA <span className="text-white/80 font-medium text-base">App</span>
                 <span className="text-[9px] uppercase font-mono tracking-widest px-2 py-0.5 rounded-full bg-[#00F5D4]/10 text-[#00F5D4] border border-[#00F5D4]/30 ml-1">
-                  RADAR LIVE
+                  PILOT LIVE
                 </span>
               </span>
             </div>
@@ -51,14 +51,14 @@ export default function Navbar({ onOpenReviewModal }) {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#00F5D4] opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-[#00F5D4]"></span>
             </span>
-            <span className="tracking-wide">PROXIMITY ENGINE: ONLINE</span>
+            <span className="tracking-wide">LIVE IN YOUR CITY</span>
           </div>
         </div>
 
         {/* Desktop Navigation Links */}
         <nav className="hidden md:flex items-center gap-8 text-xs uppercase tracking-wider font-mono text-gray-300">
-          <a href="#showcase" className="hover:text-[#00F5D4] transition-colors">App Interface</a>
-          <a href="#features" className="hover:text-[#00F5D4] transition-colors">Core Systems</a>
+          <a href="#showcase" className="hover:text-[#00F5D4] transition-colors">Explore the App</a>
+          <a href="#features" className="hover:text-[#00F5D4] transition-colors">Features</a>
           <a href="#reviews" className="hover:text-[#00F5D4] transition-colors flex items-center gap-1.5">
             <Star className="w-3.5 h-3.5 text-[#00F5D4] fill-[#00F5D4]" />
             Reviews
@@ -73,14 +73,14 @@ export default function Navbar({ onOpenReviewModal }) {
             className="px-4 py-2 rounded-lg text-xs font-mono uppercase tracking-wider text-gray-300 hover:text-white bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] hover:border-[#00F5D4]/40 transition-all flex items-center gap-2"
           >
             <Star className="w-3.5 h-3.5 text-[#00F5D4]" />
-            <span>Drop Review</span>
+            <span>Leave a Review</span>
           </button>
           
           <a
             href="#waitlist"
             className="relative group px-5 py-2.5 rounded-lg text-xs font-bold uppercase tracking-wider bg-gradient-to-r from-[#914BF1] to-[#7928CA] hover:from-[#8233E8] hover:to-[#6B21A8] text-white shadow-lg shadow-[#914BF1]/25 hover:shadow-[#914BF1]/40 transition-all flex items-center gap-1.5 border border-white/10"
           >
-            <span>Get Early Access</span>
+            <span>Download the App</span>
             <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform text-[#00F5D4]" />
           </a>
         </div>

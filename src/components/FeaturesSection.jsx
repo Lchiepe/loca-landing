@@ -5,33 +5,33 @@ export default function FeaturesSection() {
   const features = [
     {
       sys: '01',
-      title: 'Interactive MyMap & 3D Radar',
-      tag: 'REAL-TIME PROXIMITY',
-      description: 'Connect directly with the heartbeat of your city. Powered by native Google Maps 3D engine, MyMap allows you to broadcast your live radar, explore active hotspots in SoHo NYC and Downtown Toronto, and drop pins spontaneously without awkward "where are you?" texts.',
+      title: '3D Interactive MyMap',
+      tag: 'EXPLORE YOUR CITY',
+      description: 'See your city in 3D, discover cool places nearby, and check out live events around you—without endless scrolling.',
       screenshot: 'assets/screenshots/clean_mymap_soho_nyc.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
-      stats: 'Sub-second Radar Updates',
-      caption: 'MyMap 3D Radar (SoHo NYC)'
+      stats: 'Live 3D City Map',
+      caption: '3D Interactive MyMap'
     },
     {
       sys: '02',
-      title: 'Seamless Plan Creation & Sync',
-      tag: 'COORDINATE TO EVENT',
-      description: 'Turn any pinned map location into an event in seconds. Schedule exact times, customize duration, push directly to Google Calendar, and broadcast to targeted interest tags (#art, #photography, #music, #clubs).',
+      title: 'Events of Any Kind',
+      tag: 'CREATE & DISCOVER',
+      description: 'Create hangouts, pop-ups, or big events in seconds. Pick a spot on the map, sync your calendar, and share with one tap.',
       screenshot: 'assets/screenshots/clean_plan_creation_form.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
-      stats: '1-Tap Google Calendar Sync',
-      caption: 'Event Creation from Map Pin'
+      stats: '1-Tap Calendar Sync',
+      caption: 'Create & Share Events'
     },
     {
       sys: '03',
-      title: 'Community Circles & Live Chat',
-      tag: 'GENERIC ACCOUNTS & MUTUALS',
-      description: 'Discover nearby accounts (Emily Brown, Thomas Lee, Pierre, Jack Roy) matching your exact passions. Share concert tickets, confirm meetup coordinates at Dupont St, and coordinate real plans with zero feed clutter.',
+      title: 'Chats & Communities',
+      tag: 'FIND YOUR PEOPLE',
+      description: 'Chat with friends, meet new people who share your interests, and coordinate plans together in one place.',
       screenshot: 'assets/screenshots/clean_chat_coordination.png',
       badgeColor: 'text-[#00F5D4] bg-[#00F5D4]/10 border-[#00F5D4]/30',
-      stats: 'Zero Algorithmic Manipulation',
-      caption: 'Chat Coordination with Emily'
+      stats: 'Share in One Tap',
+      caption: 'Chat & Plan Together'
     }
   ];
 
@@ -45,7 +45,7 @@ export default function FeaturesSection() {
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.04] border border-white/[0.08] mb-4">
               <Sparkles className="w-3 h-3 text-[#00F5D4]" />
-              <span className="text-[11px] font-mono uppercase text-gray-300">CORE ARCHITECTURE</span>
+              <span className="text-[11px] font-mono uppercase text-gray-300">WHY YOU'LL LOVE IT</span>
             </div>
             <h2 className="font-display font-black text-4xl sm:text-5xl lg:text-6xl uppercase tracking-tight text-white leading-tight">
               ENGINEERED FOR <br />
@@ -69,7 +69,7 @@ export default function FeaturesSection() {
               <div>
                 <div className="flex items-center justify-between mb-5">
                   <span className="font-mono text-2xl font-black text-white/20 group-hover:text-white/60 transition-colors">
-                    SYS_{item.sys}
+                    {item.sys}
                   </span>
                   <span className={`text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 rounded-full border ${item.badgeColor}`}>
                     {item.tag}

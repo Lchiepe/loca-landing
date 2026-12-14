@@ -7,62 +7,62 @@ export default function AppInterfaceShowcase() {
   const screens = [
     {
       id: 'map',
-      title: 'MyMap 3D Radar & Grid',
-      category: 'NAVIGATION & REAL-WORLD PROXIMITY',
+      title: '3D Interactive MyMap',
+      category: 'EXPLORE YOUR CITY',
       image: 'assets/screenshots/clean_mymap_soho_nyc.png',
-      description: 'The core MyMap engine rendering native 3D dark-mode building footprints across SoHo New York and Downtown Toronto. Broadcast live radar, tap any coordinate for instant place details, and see nearby venues with zero feed clutter.',
+      description: 'See your city come alive in 3D. Tap any spot on the map to check out what is happening nearby, save your favorite places, or drop a pin for friends.',
       highlights: [
-        'Native Google Maps 3D dark mode rendering',
-        'Direct coordinate search (SoHo Broadway, Downtown Toronto)',
-        'Sub-second location ping & spot action sheet'
+        'Smooth 3D dark-mode city map',
+        'Search any neighborhood or spot instantly',
+        'See live events and nearby places at a glance'
       ]
     },
     {
       id: 'nearby',
-      title: 'Curated Nearby Hotspots',
-      category: 'SWIPEABLE VENUE RADAR',
+      title: 'Discover New Places',
+      category: 'CURATED SPOTS NEARBY',
       image: 'assets/screenshots/clean_mymap_nearby_nyc.png',
-      description: 'A dedicated carousel exploring the top venues right around your selected pin (e.g. Beyond The Pale, Treinta Treinta). View authentic distances, venue ratings, and category badges without leaving the map.',
+      description: 'Swipe through top-rated cafes, bars, parks, and hidden gems right around you—complete with distance, ratings, and 1-tap directions.',
       highlights: [
-        'Swipeable 8-spot nearby radar carousel',
-        'Precise distance metrics (200m away) and verified tags',
-        'Direct 1-tap route guidance and spot bookmarks'
+        'Swipeable cards for nearby hotspots',
+        'Filter by food, coffee, bars, parks, and more',
+        'Save favorites or share spots with friends'
       ]
     },
     {
       id: 'planner',
-      title: 'Seamless Plan Creation',
-      category: 'COORDINATE-TO-EVENT ENGINE',
+      title: 'Create Events of Any Kind',
+      category: 'EVENTS & HANGOUTS',
       image: 'assets/screenshots/clean_plan_creation_form.png',
-      description: 'Turn any spot on the map into a structured hangout in seconds. Select date, time duration, auto-fill address from the map pin, toggle Google Calendar sync, and broadcast to target communities.',
+      description: 'From casual coffee meetups to concerts and community pop-ups, turn any spot on the map into an event in seconds and share it with one tap.',
       highlights: [
-        'Direct map-pin coordinate autofill',
-        'Push to Google Calendar in 1 click',
-        'Targeted community distribution (#art, #music, #photography)'
+        'Pick any location straight from the map',
+        'Sync to Google Calendar in 1 tap',
+        'Tag interests like #art, #music, or #food'
       ]
     },
     {
       id: 'community',
-      title: 'Generic Circles & Mutuals',
-      category: 'MEMBERS & PASSION TAGS',
+      title: 'Find Your People',
+      category: 'COMMUNITIES & FRIENDS',
       image: 'assets/screenshots/clean_generic_accounts.png',
-      description: 'Discover nearby accounts and mutuals (Emily Brown, Thomas Lee, Pierre, Jack Roy) matching your exact community interests and hobbies across major metropolitan centers.',
+      description: 'Meet new people and join local communities that share your exact interests—whether you are into live music, art, gaming, or exploring.',
       highlights: [
-        'Interest tag matching (#music, #clubs, #science, #gaming)',
-        'Direct 1-tap friend requests and messaging',
-        'Transparent community networking without feed manipulation'
+        'Match with people by shared interests',
+        'Add friends and message in 1 tap',
+        'Real-world connections without the feed noise'
       ]
     },
     {
       id: 'chats',
-      title: 'Direct Chat & Plan Sync',
-      category: 'REAL-TIME COORDINATION',
+      title: 'Chat & Share Plans',
+      category: 'GROUP COORDINATION',
       image: 'assets/screenshots/clean_chat_coordination.png',
-      description: 'Coordinate hangouts smoothly with in-app chat threads. Share concert tickets, confirm meetup times at Dupont St, and keep group plans synced in one place.',
+      description: 'Keep everyone on the same page with built-in chat. Share event cards, concert tickets, and meetup spots without switching apps.',
       highlights: [
-        'Concert ticket and event preview card embedding',
-        'Real-time messaging with friends and community circles',
-        'Direct link to your shared daily planner'
+        'Share events and tickets right inside chat',
+        'Message friends and community groups',
+        'Everything synced with your daily planner'
       ]
     }
   ];
@@ -79,13 +79,13 @@ export default function AppInterfaceShowcase() {
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#00F5D4]/10 border border-[#00F5D4]/30 text-[#00F5D4] text-xs font-mono uppercase mb-4">
             <Smartphone className="w-3.5 h-3.5" />
-            <span>AUTHENTIC PRODUCT INTERFACE</span>
+            <span>SEE IT IN ACTION</span>
           </div>
           <h2 className="font-display font-black text-4xl sm:text-5xl uppercase tracking-tight text-white">
             INSIDE THE <span className="text-teal-gradient">LOCA APP.</span>
           </h2>
           <p className="mt-4 text-gray-400 text-sm sm:text-base leading-relaxed">
-            Direct captures from the active mobile build running on Android & iOS. Designed with Flutter for fluid 60fps performance across major cities.
+            Swipe through real screens from LOCA App. From exploring your city in 3D to creating events and chatting with friends, everything is just a tap away.
           </p>
 
           {/* Interactive Screen Tabs */}
@@ -138,8 +138,8 @@ export default function AppInterfaceShowcase() {
             </div>
 
             <div className="pt-4 border-t border-white/[0.08] flex items-center gap-4 text-xs font-mono text-gray-400">
-              <span className="text-[#00F5D4]">● NATIVE FLUTTER UI</span>
-              <span>● DARK MODE OPTIMIZED</span>
+              <span className="text-[#00F5D4]">● iOS &amp; ANDROID</span>
+              <span>● BUILT FOR EVERYBODY</span>
             </div>
           </div>
 
